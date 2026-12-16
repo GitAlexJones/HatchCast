@@ -2,255 +2,410 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>HatchCast</title>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%20width%3D%22512%22%20height%3D%22512%22%20xmlns%3Ac2pa%3D%22http%3A//c2pa.org/manifest%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22hcBg%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%2315394a%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%2308161b%22/%3E%3C/linearGradient%3E%3CradialGradient%20id%3D%22hcEgg%22%20cx%3D%22.36%22%20cy%3D%22.32%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ffc2ad%22/%3E%3Cstop%20offset%3D%22.5%22%20stop-color%3D%22%23ff6f4f%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c9381d%22/%3E%3C/radialGradient%3E%3ClinearGradient%20id%3D%22hcLine%22%20x1%3D%220%22%20y1%3D%221%22%20x2%3D%221%22%20y2%3D%220%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237cc7d4%22%20stop-opacity%3D%22.35%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%237cc7d4%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2215%22%20fill%3D%22url%28%23hcBg%29%22/%3E%3Crect%20x%3D%22.5%22%20y%3D%22.5%22%20width%3D%2263%22%20height%3D%2263%22%20rx%3D%2214.5%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%22.14%22/%3E%3Cg%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%22.07%22%20stroke-width%3D%221%22%3E%3Cpath%20d%3D%22M8%2018H56M8%2030H56M8%2042H56%22/%3E%3Cpath%20d%3D%22M20%2010V54M36%2010V54M52%2010V54%22/%3E%3C/g%3E%3Cpath%20d%3D%22M8%2050C14%2049%2018%2046%2022.5%2042.5S29%2037%2031%2035.5%22%20fill%3D%22none%22%20stroke%3D%22url%28%23hcLine%29%22%20stroke-width%3D%222.6%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%229%22%20cy%3D%2249.8%22%20r%3D%221.7%22%20fill%3D%22%237cc7d4%22%20fill-opacity%3D%22.55%22/%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2247.6%22%20r%3D%221.7%22%20fill%3D%22%237cc7d4%22%20fill-opacity%3D%22.75%22/%3E%3Ccircle%20cx%3D%2222.5%22%20cy%3D%2242.6%22%20r%3D%221.7%22%20fill%3D%22%237cc7d4%22/%3E%3Cellipse%20cx%3D%2235%22%20cy%3D%2231%22%20rx%3D%229.4%22%20ry%3D%2210%22%20fill%3D%22url%28%23hcEgg%29%22/%3E%3Cellipse%20cx%3D%2231.6%22%20cy%3D%2226.6%22%20rx%3D%223%22%20ry%3D%222.2%22%20fill%3D%22%23fff%22%20fill-opacity%3D%22.55%22%20transform%3D%22rotate%28-30%2031.6%2026.6%29%22/%3E%3Ccircle%20cx%3D%2238.2%22%20cy%3D%2229.4%22%20r%3D%222.5%22%20fill%3D%22%230b1a20%22/%3E%3Ccircle%20cx%3D%2238.9%22%20cy%3D%2228.7%22%20r%3D%22.7%22%20fill%3D%22%23fff%22%20fill-opacity%3D%22.8%22/%3E%3Cpath%20d%3D%22M44%2025.5C48%2023%2051%2019.5%2054.5%2015.5%22%20fill%3D%22none%22%20stroke%3D%22%23ff8a6b%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-dasharray%3D%220.1%204.2%22/%3E%3Ccircle%20cx%3D%2255%22%20cy%3D%2215%22%20r%3D%223.4%22%20fill%3D%22none%22%20stroke%3D%22%23ff8a6b%22%20stroke-width%3D%221.6%22/%3E%3Ccircle%20cx%3D%2255%22%20cy%3D%2215%22%20r%3D%221.1%22%20fill%3D%22%23ff8a6b%22/%3E%3Cmetadata%3E%3Cc2pa%3Amanifest%3EAAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxMWI5NjMyMy00NmZlLTQ5Y2UtYWYzNS0zYzYzNTkwNzRkNmUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaDSrMBibWpboUalQfa7uCMkAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpmMWRkM2UwMC1jYjZlLTQ5YzQtYTEyZC1kMDYxY2E3ZWNkN2VscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNow29b%2BIFgG07vz92CwYu56wAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggQ8WYqXIW0jPfEyxKmAmVxubG0BMQWwDgLPShmEZKEdOkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaKljMbpI1c17ZKP5joa6aHsAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIJUa7GmCnPs/mPdOuX4545k6G7yUicJuFdjoT7pXLnf4ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GQcKZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjExYjk2MzIzLTQ2ZmUtNDljZS1hZjM1LTNjNjM1OTA3NGQ2ZS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjQzYTNmNGYwLTEzMGItNGVjMS05YmI3LWMzMDYwNGNhYjM3Y3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBDxZipchbSM98TLEqYCZXG5sbQExBbAOAs9KGYRkoR06JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg55wTF6c7%2B0GPOyPlaoQt/gWc1IYuuURWTvUp6K6HZWuiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggvl75P4%2BNqQquWlKsotTQTtfED1fXWmQglIuiF1OypA50Y2xhaW1fZ2VuZXJhdG9yX2luZm%2BjZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj%2BOPEz5o%2BnMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1%2BUCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9%2B1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQB6i3dOainvUa3wgFWsXpQFpsIFcihx3VnVrzt9ikTGi0AYErXG3XcA%2BLLQ6%2Biry1o8gtG82cNR6mqaUO6EVZ5Y%3D%3C/c2pa%3Amanifest%3E%3C/metadata%3E%3C/svg%3E">
-<meta name="claude:search" content="HatchCast is a professional incubation tracker for chum and Chinook salmon eggs. Hatchery staff log daily water temperature per egg lot; it totals accumulated thermal units (ATUs), predicts eyed, hatch and emergence, and compares ATU math with an experimental temperature-adjusted model on an accuracy scoreboard. Dark river-toned header with a development timeline, clean cards for logging and records, plus instructions and terms pages.">
+<meta name="claude:search" content="HatchCast is a phone-first incubation forecaster for chum, Chinook and coho salmon eggs. Hatchery staff log daily water temperature per egg lot; each lot card leads with the predicted hatch or emergence date, days left, a status color and an uncertainty band, with a timeline of all lots, CTU or ATU units, dark and high-contrast modes, and an experimental accuracy scoreboard.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22hcBg%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%2315394a%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%2308161b%22/%3E%3C/linearGradient%3E%3CradialGradient%20id%3D%22hcEgg%22%20cx%3D%22.36%22%20cy%3D%22.32%22%20r%3D%22.75%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ffc2ad%22/%3E%3Cstop%20offset%3D%22.5%22%20stop-color%3D%22%23ff6f4f%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c9381d%22/%3E%3C/radialGradient%3E%3ClinearGradient%20id%3D%22hcLine%22%20x1%3D%220%22%20y1%3D%221%22%20x2%3D%221%22%20y2%3D%220%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237cc7d4%22%20stop-opacity%3D%22.35%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%237cc7d4%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2215%22%20fill%3D%22url%28%23hcBg%29%22/%3E%3Crect%20x%3D%22.5%22%20y%3D%22.5%22%20width%3D%2263%22%20height%3D%2263%22%20rx%3D%2214.5%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%22.14%22/%3E%3Cg%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%22.07%22%20stroke-width%3D%221%22%3E%3Cpath%20d%3D%22M8%2018H56M8%2030H56M8%2042H56%22/%3E%3Cpath%20d%3D%22M20%2010V54M36%2010V54M52%2010V54%22/%3E%3C/g%3E%3Cpath%20d%3D%22M8%2050C14%2049%2018%2046%2022.5%2042.5S29%2037%2031%2035.5%22%20fill%3D%22none%22%20stroke%3D%22url%28%23hcLine%29%22%20stroke-width%3D%222.6%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%229%22%20cy%3D%2249.8%22%20r%3D%221.7%22%20fill%3D%22%237cc7d4%22%20fill-opacity%3D%22.55%22/%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2247.6%22%20r%3D%221.7%22%20fill%3D%22%237cc7d4%22%20fill-opacity%3D%22.75%22/%3E%3Ccircle%20cx%3D%2222.5%22%20cy%3D%2242.6%22%20r%3D%221.7%22%20fill%3D%22%237cc7d4%22/%3E%3Cellipse%20cx%3D%2235%22%20cy%3D%2231%22%20rx%3D%229.4%22%20ry%3D%2210%22%20fill%3D%22url%28%23hcEgg%29%22/%3E%3Cellipse%20cx%3D%2231.6%22%20cy%3D%2226.6%22%20rx%3D%223%22%20ry%3D%222.2%22%20fill%3D%22%23fff%22%20fill-opacity%3D%22.55%22%20transform%3D%22rotate%28-30%2031.6%2026.6%29%22/%3E%3Ccircle%20cx%3D%2238.2%22%20cy%3D%2229.4%22%20r%3D%222.5%22%20fill%3D%22%230b1a20%22/%3E%3Ccircle%20cx%3D%2238.9%22%20cy%3D%2228.7%22%20r%3D%22.7%22%20fill%3D%22%23fff%22%20fill-opacity%3D%22.8%22/%3E%3Cpath%20d%3D%22M44%2025.5C48%2023%2051%2019.5%2054.5%2015.5%22%20fill%3D%22none%22%20stroke%3D%22%23ff8a6b%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-dasharray%3D%220.1%204.2%22/%3E%3Ccircle%20cx%3D%2255%22%20cy%3D%2215%22%20r%3D%223.4%22%20fill%3D%22none%22%20stroke%3D%22%23ff8a6b%22%20stroke-width%3D%221.6%22/%3E%3Ccircle%20cx%3D%2255%22%20cy%3D%2215%22%20r%3D%221.1%22%20fill%3D%22%23ff8a6b%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE premium field instrument: quiet, exact, confident
-   IDEA a hatchery incubation control panel: lot, running ATU, next milestone, the development timeline
-   PICTURE the incubation timeline: progress line through eyed, hatch and emergence ranges, with predicted dates
-   COLOUR deep river slate header, white working surface, chinook-red accent, cool grey rules
+/* VOICE premium field instrument: quiet, exact, confident, usable with wet hands
+   IDEA a hatchery forecast board: each lot's next milestone date first, readings one tap below
+   PICTURE lot cards with a forecast band strip and progress bar; a timeline of all lots
+   COLOUR deep river slate header, white working surface, chinook-coral accent, green/amber/red status
    TYPE Inter Tight for numerals and headings + Inter for text
-   LAYOUT dark header holds lot switch, ATU and timeline; cards below in two columns; one column on phones */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1114);--surf:light-dark(#ffffff,#111b1f);--ink:light-dark(#0e171a,#e8eef0);--mut:light-dark(#5a6a70,#93a5ab);--line:light-dark(#e2e8ea,#22323a);--soft:light-dark(#f3f6f7,#152227);--acc:light-dark(#d9482b,#ff6f4f);--deep:#0c1c22;--deep2:#12303a;--on:#eef4f5;--onm:#9db3ba}
+   LAYOUT one centred phone-width column, sticky log button at the bottom; timeline widens on laptops */
+:root{color-scheme:light dark;--bg:light-dark(#f7f9fa,#0a1114);--surf:light-dark(#ffffff,#111b1f);--ink:light-dark(#0e171a,#e8eef0);--mut:light-dark(#566870,#97a9af);--line:light-dark(#dfe6e8,#23343b);--soft:light-dark(#eef3f4,#16252b);--acc:light-dark(#d9482b,#ff6f4f);--onacc:#fff;--band:light-dark(rgba(217,72,43,.16),rgba(255,111,79,.22));--ok:light-dark(#1d7f46,#4fd08c);--warn:light-dark(#a8620a,#ffb547);--bad:light-dark(#c42b2b,#ff7070);--deep:#0c1c22;--deep2:#12303a;--on:#eef4f5;--onm:#a3b8bf}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root.hc{color-scheme:dark;--bg:#000;--surf:#000;--ink:#fff;--mut:#f2f2f2;--line:#fff;--soft:#1a1a1a;--acc:#ffd400;--onacc:#000;--band:rgba(255,212,0,.35);--ok:#3dff8b;--warn:#ffd400;--bad:#ff6b6b;--deep:#000;--deep2:#000;--on:#fff;--onm:#f2f2f2}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:16px}
-body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-.in{max-width:1080px;margin:0 auto;padding:0 max(4vw,16px)}
-h1,h2,.num{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.02em}
-.top{background:linear-gradient(180deg,var(--deep),var(--deep2));color:var(--on);padding:18px 0 30px}
-.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
-.brand{display:flex;align-items:center;gap:10px;font:600 17px "Inter Tight",sans-serif}
-.brand svg{width:34px;height:34px;flex:none}
-.brand span{font:700 21px "Inter Tight",sans-serif;letter-spacing:-.03em}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+.hc body{font-weight:500}
+.in{max-width:780px;margin:0 auto;padding:0 max(4vw,16px,env(safe-area-inset-left))}
+.wide{max-width:1080px}
+h1,h2,h3,.num{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.02em}
+button,input,select{font:inherit}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.top{background:linear-gradient(180deg,var(--deep),var(--deep2));color:var(--on);padding:14px 0 0;border-bottom:1px solid var(--line)}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px}
+.brand svg{width:36px;height:36px;flex:none}
+.brand span{font:700 22px "Inter Tight",sans-serif;letter-spacing:-.03em}
 .brand em{font-style:normal;color:#ff6f4f}
-.seg{display:flex;flex-wrap:wrap;gap:6px}
-.seg button{font:500 14px Inter,sans-serif;min-height:40px;padding:0 14px;border-radius:9px;border:1px solid rgba(255,255,255,.16);background:transparent;color:var(--onm);cursor:pointer}
-.helpl{display:inline-flex;align-items:center;min-height:40px;padding:0 6px;color:var(--onm);font-size:14px;text-decoration:underline;text-underline-offset:3px}
-.helpl:hover{color:var(--on)}
-.seg button[aria-pressed=true]{background:rgba(255,255,255,.1);color:var(--on);border-color:rgba(255,255,255,.38)}
-.hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:end;margin-top:26px}
-.lotname{color:var(--onm);font-size:14px;margin:0 0 4px}
-.big{font-size:clamp(60px,11vw,96px);font-weight:600;line-height:.95;margin:0;white-space:nowrap}
-.big span{font-size:.24em;font-weight:500;color:var(--onm);margin-left:8px;letter-spacing:0}
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid rgba(255,255,255,.14)}
-.stat{padding:12px 12px 0 0}
-.stat dt{font-size:12.5px;color:var(--onm)}
-.stat dd{margin:2px 0 0;font:600 20px "Inter Tight",sans-serif;white-space:nowrap}
-.stat dd.a{color:#ff8a6b}
-.tl{position:relative;height:96px;margin-top:30px}
-.tl .rail{position:absolute;left:0;right:0;top:30px;height:4px;border-radius:2px;background:rgba(255,255,255,.14)}
-.tl .fill{position:absolute;left:0;top:30px;height:4px;border-radius:2px;background:linear-gradient(90deg,#ff9a7a,#ff6f4f)}
-.tl .zone{position:absolute;top:22px;height:20px;border-radius:4px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.28)}
-.tl .zone.done{background:rgba(255,111,79,.22);border-color:rgba(255,138,107,.7)}
-.tl .ms{position:absolute;top:50px;transform:translateX(-50%);font-size:12.5px;color:var(--onm);text-align:center;white-space:nowrap;line-height:1.35}
-.tl .ms b{display:block;color:var(--on);font-weight:600;font-size:13px}
-.tl .ms.r{transform:translateX(-100%);text-align:right}
-.tl .dot{position:absolute;top:23px;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:#ff6f4f;box-shadow:0 0 0 5px rgba(255,111,79,.25);transition:left .6s ease}
-.tl .now{position:absolute;top:0;transform:translateX(-50%);font-size:12px;color:#ff8a6b;font-weight:600;white-space:nowrap}
-@media(prefers-reduced-motion:reduce){.tl .dot{transition:none}}
-.alert{margin:14px 0 0;font-size:14px;color:#ffc2b2}
-.leg{display:none;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:-40px;font-size:12.5px;color:var(--onm);line-height:1.35}
-.leg b{display:block;color:var(--on);font-weight:600;font-size:13px}
-@media(max-width:600px){.tl{height:56px}.tl .ms{display:none}.leg{display:grid;margin-top:0}}
-main{padding:28px 0 12px}
-.cols{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:20px;align-items:start}
-.card{background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:20px}
-.card+.card{margin-top:20px}
-h2{font-size:19px;font-weight:600;margin:0 0 14px;display:flex;justify-content:space-between;align-items:center;gap:8px}
-form{display:grid;gap:14px}
-label{display:grid;gap:5px;font-size:13px;font-weight:500;color:var(--mut)}
-input,select{font:16px Inter,sans-serif;min-height:46px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--soft);color:var(--ink);width:100%}
-input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
-.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-.tempin{position:relative}
-.tempin input{font:600 28px "Inter Tight",sans-serif;min-height:64px;padding-right:64px}
-.tempin .u{position:absolute;right:8px;bottom:9px;display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
-.u button{font:600 13px Inter,sans-serif;min-height:30px;min-width:38px;border:0;background:var(--surf);color:var(--mut);cursor:pointer}
-.u button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-.hu{display:flex;border:1px solid rgba(255,255,255,.2);border-radius:9px;overflow:hidden}
-.hu button{background:transparent;color:var(--onm);min-height:38px;padding:0 12px;font:600 13px Inter,sans-serif;border:0;cursor:pointer}
-.hu button[aria-pressed=true]{background:rgba(255,255,255,.14);color:var(--on)}
-.btn{font:600 15px Inter,sans-serif;min-height:48px;border:0;border-radius:10px;background:var(--acc);color:#fff;cursor:pointer;padding:0 18px}
-.btn.g{background:transparent;color:var(--ink);border:1px solid var(--line)}
-.btn.sm{min-height:40px;font-size:13.5px;padding:0 12px}
-.hint{font-size:13px;color:var(--mut);margin:0}
-.tw{overflow:auto;max-height:420px;margin:0 -20px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.hc .brand em{color:#ffd400}
+.ctl{display:flex;gap:8px;flex-wrap:wrap}
+.seg{display:flex;border:1px solid rgba(255,255,255,.24);border-radius:10px;overflow:hidden}
+.seg button{background:transparent;color:var(--onm);min-height:40px;padding:0 11px;font-weight:600;font-size:13px;border:0;cursor:pointer}
+.seg button[aria-pressed=true]{background:rgba(255,255,255,.16);color:var(--on)}
+.hc .seg button[aria-pressed=true]{background:#fff;color:#000}
+.tabs{display:flex;gap:4px;margin-top:14px}
+.tabs button,.tabs a{background:none;border:0;color:var(--onm);font-weight:600;font-size:15px;padding:12px 14px;min-height:46px;cursor:pointer;border-bottom:3px solid transparent;text-decoration:none;display:inline-flex;align-items:center}
+.tabs [aria-selected=true]{color:var(--on);border-bottom-color:#ff6f4f}
+.hc .tabs [aria-selected=true]{border-bottom-color:#ffd400}
+.tabs a{margin-left:auto}
+@media(max-width:600px){.tabs button,.tabs a{padding:12px 10px}}
+input[type=number]::-webkit-inner-spin-button,input[type=number]::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+input[type=number]{-moz-appearance:textfield}
+@media(max-width:600px){.ctl{width:100%}.seg button{padding:0 10px}}
+.tip{margin:0;padding:10px 0 12px;font-size:13.5px;color:var(--onm);display:flex;gap:8px;align-items:flex-start;border-top:1px solid rgba(255,255,255,.08)}
+.tip b{color:var(--on);font-weight:600}
+.tip button{margin-left:auto;background:none;border:0;color:var(--onm);font-size:13px;text-decoration:underline;cursor:pointer;min-height:32px;white-space:nowrap}
+main{padding:18px 0 8px}
+[hidden]{display:none!important}
+@media(max-width:600px){.acts.dlg{display:grid;grid-template-columns:1fr 1fr}}
+.tip>span{flex:1}
+.toast{width:max-content;max-width:calc(100% - 32px)}
+.detail h4:not(:first-child){border-top:1px solid var(--line);padding-top:18px;margin-top:24px}
+input[type=file]::file-selector-button{font:600 14px Inter,system-ui,sans-serif;min-height:40px;padding:0 14px;margin-right:12px;border-radius:10px;border:1.5px solid var(--line);background:var(--surf);color:var(--ink);cursor:pointer}
+input[type=file]{color:var(--mut);font-size:13.5px}
+.trk .lb.lo{top:38px;font-weight:500;color:var(--mut)}
+.trk.two{height:56px}
+.trk .lb{background:var(--surf);padding:0 3px;border-radius:4px;z-index:1;line-height:1.35}
+@media(max-width:600px){.ctl{justify-content:space-between}.xr>svg{display:none}.xr .v{flex-direction:column}.xr .k{letter-spacing:.04em}}
+.card,.lc{background:var(--surf);border:1px solid var(--line);border-radius:16px;padding:18px}
+.hc .card,.hc .lc{border-width:2px}
+.stack>*+*{margin-top:14px}
+.lc{cursor:default}
+.lc.sel{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
+.lh{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+.lh h3{margin:0;font-size:19px;line-height:1.2}
+.sub{margin:2px 0 0;font-size:13.5px;color:var(--mut)}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;border-radius:99px;padding:4px 10px 4px 6px;white-space:nowrap;border:1.5px solid currentColor}
+.pill svg{width:18px;height:18px;flex:none}
+.s-ok{color:var(--ok)}.s-warn{color:var(--warn)}.s-bad{color:var(--bad)}
+.tag{font-size:11.5px;font-weight:600;color:var(--mut);background:var(--soft);border-radius:6px;padding:2px 7px;margin-left:6px;vertical-align:2px}
+.fc{margin-top:14px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-items:end}
+.fc .lab{font-size:13px;color:var(--mut);font-weight:500}
+.fc .date{font:700 clamp(34px,9vw,44px)/1 "Inter Tight",sans-serif;letter-spacing:-.03em;white-space:nowrap}
+.fc .left{text-align:right}
+.fc .left b{display:block;font:700 30px/1 "Inter Tight",sans-serif;color:var(--acc);white-space:nowrap}
+.fc .left span{font-size:13px;color:var(--mut)}
+.likely{grid-column:1/-1;font-size:14px;color:var(--ink);margin:4px 0 0}
+.likely small{color:var(--mut);font-size:13px}
+.strip{position:relative;height:40px;margin:12px 0 2px}
+.strip .ax{position:absolute;left:0;right:0;top:15px;height:2px;background:var(--line)}
+.strip .bd{position:absolute;top:8px;height:16px;border-radius:8px;background:var(--band);border:1.5px solid var(--acc)}
+.strip .md{position:absolute;top:4px;width:3px;height:24px;margin-left:-1.5px;background:var(--acc);border-radius:2px}
+.strip .nw{position:absolute;top:9px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--ink);border:3px solid var(--surf)}
+.strip .tk{position:absolute;top:27px;font-size:12px;color:var(--mut);white-space:nowrap;transform:translateX(-50%)}
+.strip .tk.l{transform:none}.strip .tk.r{transform:translateX(-100%)}
+.pg{margin-top:12px}
+.pg .row{display:flex;justify-content:space-between;font-size:13px;color:var(--mut);gap:8px}
+.pg .row b{color:var(--ink);font-weight:600}
+.pb{height:10px;border-radius:5px;background:var(--soft);overflow:hidden;margin-top:6px;border:1px solid var(--line)}
+.pb i{display:block;height:100%;background:var(--acc);border-radius:5px;transition:width .5s ease}
+@media(prefers-reduced-motion:reduce){.pb i{transition:none}}
+.meta{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:12px;font-size:13.5px;color:var(--mut)}
+.meta b{color:var(--ink);font-weight:600}
+.note{margin:10px 0 0;font-size:13.5px;padding:8px 10px;border-radius:10px;background:var(--soft);border-left:3px solid var(--warn)}
+.note.bad{border-left-color:var(--bad)}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.btn{min-height:48px;border-radius:12px;border:0;background:var(--acc);color:var(--onacc);font-weight:600;font-size:15px;padding:0 16px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
+.btn.g{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn.sm{min-height:42px;font-size:14px;padding:0 12px}
+.btn svg{width:20px;height:20px}
+.detail{margin-top:14px;border-top:1px dashed var(--line);padding-top:14px}
+.detail h4{font:600 16px "Inter Tight",sans-serif;margin:16px 0 8px;display:flex;align-items:center;gap:8px;justify-content:space-between}
+.detail h4:first-child{margin-top:0}
+.tw{overflow:auto;max-height:360px;border:1px solid var(--line);border-radius:12px}
+.tw.free{max-height:none}
 table{border-collapse:collapse;width:100%;font-size:14.5px}
 th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
-th:first-child,td:first-child{padding-left:20px}
-th{font-weight:500;color:var(--mut);font-size:12.5px;position:sticky;top:0;background:var(--surf)}
+th{font-weight:600;color:var(--mut);font-size:12.5px;position:sticky;top:0;background:var(--surf)}
+tr:last-child td{border-bottom:0}
 .n{text-align:right;font-variant-numeric:tabular-nums}
-.x{border:0;background:none;color:var(--mut);cursor:pointer;min-height:36px;min-width:36px;border-radius:8px;font-size:17px}
-.x:hover{background:var(--soft);color:var(--acc)}
-.acts{display:flex;flex-wrap:wrap;gap:8px}
-.pill{font-size:12px;font-weight:500;color:var(--mut);background:var(--soft);border-radius:99px;padding:3px 10px}
-details summary{cursor:pointer;font-weight:600;min-height:40px;display:flex;align-items:center}
-footer{border-top:1px solid var(--line);margin-top:28px;padding:20px 0 28px;font-size:13.5px;color:var(--mut)}
-footer .in{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;align-items:center}
-footer nav{display:flex;flex-wrap:wrap;gap:18px}
-footer a{color:var(--ink);text-decoration:none;font-weight:500}
-footer a:hover{color:var(--acc)}
-.terms{position:fixed;inset:0;background:rgba(5,12,15,.6);display:none;align-items:flex-start;justify-content:center;padding:max(4vh,16px) 16px;z-index:10;overflow:auto}
-.terms.on{display:flex}
-.terms article{background:var(--surf);color:var(--ink);max-width:680px;width:100%;border-radius:16px;padding:28px clamp(20px,4vw,36px)}
-.terms h2{font-size:26px;margin-bottom:6px}
-.terms h3{font:600 15px Inter,sans-serif;margin:20px 0 4px}
-.terms p{margin:0 0 8px;color:var(--ink)}
-.toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;display:none;gap:14px;align-items:center;z-index:9;font-size:14px;box-shadow:0 8px 24px rgba(0,0,0,.2)}
-.toast button{background:none;border:0;color:var(--acc);font:600 14px Inter,sans-serif;cursor:pointer;min-height:34px}
-.stat dd small{display:block;font:500 12.5px Inter,sans-serif;color:var(--onm);margin-top:2px;white-space:normal}
-.exp{background:color-mix(in srgb,var(--acc) 14%,transparent);color:var(--acc)}
-.card h3{font:600 15px Inter,sans-serif;margin:18px 0 8px}
-.flag{margin:12px 0 0;padding:10px 12px;border-radius:10px;background:var(--soft);font-size:14px;border-left:3px solid var(--acc)}
-.obs td{vertical-align:middle}
-.obs input{min-height:40px;padding:6px 8px;font-size:15px;width:auto;max-width:160px}
-.off{font-variant-numeric:tabular-nums;color:var(--mut);font-size:12.5px;display:block}
-.tw.free{max-height:none}
+.x{border:0;background:none;color:var(--mut);cursor:pointer;min-height:40px;min-width:40px;border-radius:8px;font-size:18px}
+.x:hover{background:var(--soft);color:var(--bad)}
+.hint{font-size:13.5px;color:var(--mut);margin:6px 0 0}
+.exp{font-size:12px;font-weight:600;color:var(--acc);background:var(--band);border-radius:6px;padding:2px 8px}
+.flag{margin:10px 0 0;padding:10px 12px;border-radius:10px;background:var(--soft);font-size:14px;border-left:3px solid var(--bad)}
+.obs input{min-height:42px;padding:6px 8px;font-size:15px;width:auto;max-width:170px}
+.off{display:block;font-size:12.5px;color:var(--mut)}
+details summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
 .about p{font-size:14px;margin:6px 0}
-@media(max-width:820px){.hero,.cols{grid-template-columns:minmax(0,1fr)}.hero{gap:16px}}
-@media(max-width:600px){.obs thead{display:none}.obs tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 12px;padding:10px 20px;border-bottom:1px solid var(--line)}.obs td{border:0;padding:2px 0;white-space:normal}.obs td:first-child{grid-column:1/-1;padding-left:0}.obs td[data-l]::before{content:attr(data-l);display:block;font-size:12px;color:var(--mut)}.obs td:last-child{grid-column:1/-1}.sc th,.sc td{padding:8px 6px;font-size:13px}.sc th:first-child,.sc td:first-child{padding-left:20px}.sc td:first-child{white-space:normal}.wl{display:none}.nl{display:inline!important}}
+form{display:grid;gap:12px}
+label{display:grid;gap:5px;font-size:13px;font-weight:600;color:var(--mut)}
+input,select{font-size:16px;min-height:48px;padding:9px 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--soft);color:var(--ink);width:100%}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.onb h2{font-size:30px;margin:0 0 4px;line-height:1.1}
+.steps{list-style:none;padding:0;margin:16px 0;display:grid;gap:10px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:start;counter-increment:s}
+.steps li::before{content:counter(s);width:40px;height:40px;border-radius:50%;background:var(--band);color:var(--acc);font:700 18px "Inter Tight",sans-serif;display:grid;place-items:center}
+.steps b{display:block;font-size:16px}
+.steps span{font-size:14px;color:var(--mut)}
+.tl-legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mut);margin:0 0 12px}
+.tl-legend i{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--acc);vertical-align:-1px;margin-right:5px}
+.tl-legend i.b{border-radius:4px;width:22px;background:var(--band);border:1.5px solid var(--acc)}
+.tl-legend i.p{border-radius:3px;width:22px;height:6px;background:var(--mut);vertical-align:2px}
+.tlx{position:relative;height:22px;margin-left:var(--lw);font-size:12px;color:var(--mut)}
+.tlx span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.tlr{display:grid;grid-template-columns:var(--lw) minmax(0,1fr);gap:4px 12px;align-items:center;padding:10px 0;border-top:1px solid var(--line);cursor:pointer}
+.tlr .nm{font-weight:600;font-size:14.5px;display:flex;gap:6px;align-items:center;line-height:1.25}
+.tlr .nm svg{width:18px;height:18px;flex:none}
+.tlr .nm small{display:block;font-weight:500;color:var(--mut);font-size:12.5px}
+.trk{position:relative;height:44px}
+.trk .base{position:absolute;top:24px;height:4px;border-radius:2px;background:var(--line)}
+.trk .done{position:absolute;top:24px;height:4px;border-radius:2px;background:var(--mut)}
+.trk .bd{position:absolute;top:18px;height:16px;border-radius:6px;background:var(--band);border:1.5px solid var(--acc)}
+.trk .dt{position:absolute;top:19px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--acc);border:2px solid var(--surf)}
+.trk .lb{position:absolute;top:0;font-size:11.5px;font-weight:600;color:var(--ink);transform:translateX(-50%);white-space:nowrap}
+.trk .td{position:absolute;top:2px;bottom:0;width:2px;background:var(--ink);opacity:.5}
+.tlwrap{--lw:170px}
+@media(max-width:600px){.tlwrap{--lw:0px}.tlr{grid-template-columns:minmax(0,1fr)}.tlx{margin-left:0}}
+.fab{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom));z-index:8;width:min(560px,calc(100% - 32px));min-height:62px;font-size:18px;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.28)}
+.fab svg{width:24px;height:24px}
+.sheet{position:fixed;inset:0;background:rgba(3,10,13,.55);display:none;align-items:flex-end;justify-content:center;z-index:12}
+.sheet.on{display:flex}
+.sheet>div{background:var(--surf);color:var(--ink);width:100%;max-width:560px;border-radius:22px 22px 0 0;padding:18px 18px calc(18px + env(safe-area-inset-bottom));border:1px solid var(--line)}
+.sheet h2{margin:0;font-size:22px;display:flex;justify-content:space-between;align-items:center}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0 4px;scroll-snap-type:x mandatory}
+.chips button{flex:none;scroll-snap-align:start;min-height:44px;padding:0 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--soft);color:var(--ink);font-weight:600;font-size:14px;cursor:pointer}
+.chips button[aria-pressed=true]{border-color:var(--acc);background:var(--band)}
+.tin{display:grid;grid-template-columns:68px minmax(0,1fr) 68px;gap:10px;align-items:center;margin-top:12px}
+.tin button{height:68px;border-radius:16px;border:1.5px solid var(--line);background:var(--soft);color:var(--ink);font:700 30px "Inter Tight",sans-serif;cursor:pointer}
+.tin .box{position:relative}
+.tin input{height:68px;font:700 34px "Inter Tight",sans-serif;text-align:center;padding:0 46px 0 12px}
+.tin .u{position:absolute;right:14px;top:50%;transform:translateY(-50%);color:var(--mut);font-weight:600}
+.drow{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:12px;font-size:15px}
+.drow button{background:none;border:0;color:var(--acc);font-weight:600;cursor:pointer;min-height:44px}
+.ov{position:fixed;inset:0;background:rgba(3,10,13,.6);display:none;align-items:flex-start;justify-content:center;padding:max(4vh,16px) 16px;z-index:14;overflow:auto}
+.ov.on{display:flex}
+.ov article{background:var(--surf);color:var(--ink);max-width:680px;width:100%;border-radius:18px;padding:26px clamp(20px,4vw,34px);border:1px solid var(--line)}
+.ov h2{font-size:26px;margin:0 0 4px}
+.ov h3{font:600 15.5px Inter,sans-serif;margin:18px 0 4px}
+.ov p{margin:0 0 8px}
+.toast{position:fixed;left:50%;bottom:calc(88px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;display:none;gap:14px;align-items:center;z-index:13;font-size:14px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.toast button{background:none;border:0;color:var(--acc);font-weight:700;cursor:pointer;min-height:36px}
+.hc .toast{border:2px solid #fff}
+footer{border-top:1px solid var(--line);margin-top:24px;padding:18px 0 10px;font-size:13.5px;color:var(--mut)}
+footer .in{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between;align-items:center}
+footer nav{display:flex;gap:18px}
+footer a{color:var(--ink);text-decoration:none;font-weight:600}
+@media(max-width:600px){.obs thead{display:none}.obs tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 12px;padding:10px 12px;border-bottom:1px solid var(--line)}.obs td{border:0;padding:2px 0;white-space:normal}.obs td:first-child,.obs td:last-child{grid-column:1/-1}.obs td[data-l]::before{content:attr(data-l);display:block;font-size:12px;color:var(--mut)}.sc th,.sc td{padding:8px 6px;font-size:13px}.sc td:first-child{white-space:normal}.wl{display:none}.nl{display:inline!important}.three{grid-template-columns:minmax(0,1fr)}th,td{padding:9px 8px}}
 .nl{display:none}
-@media(max-width:520px){.stat dd{font-size:17px}.three{grid-template-columns:minmax(0,1fr)}}
+.xkick{display:flex;align-items:center;gap:8px;margin:0;font-weight:700;font-size:13.5px;color:var(--acc)}
+.xkick svg,.xr svg{width:20px;height:20px;flex:none}
+.xcard{border-color:var(--acc);border-width:1.5px}
+.xr{display:flex;align-items:center;gap:12px;margin-top:14px;padding:10px 12px 10px 14px;border-radius:12px;background:var(--soft);border:1px solid var(--line);font-size:14px;color:var(--mut)}
+.xr .k{display:block;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);margin-bottom:2px}
+.xr .v{display:flex;flex-wrap:wrap;gap:2px 16px}.xr .v b{color:var(--ink);font-weight:600}
+.xr svg{color:var(--acc)}
+.xr .t{flex:1}
+.xr button{background:var(--surf);border:1px solid var(--line);border-radius:10px;color:var(--ink);font-weight:600;font-size:13.5px;cursor:pointer;min-height:40px;white-space:nowrap;padding:0 12px}
+.xr button:hover{border-color:var(--acc)}
+@media(max-width:600px){.xt thead{display:none}.xt tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2px 12px;padding:10px 12px;border-bottom:1px solid var(--line)}.xt td{border:0;padding:2px 0;white-space:normal}.xt td:first-child{grid-column:1/-1}.xt td[data-l]::before{content:attr(data-l);display:block;font-size:12px;color:var(--mut)}}
+.fig{position:relative;height:260px;margin-top:8px}.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.fig text.gl{font-size:12px;fill:var(--mut)}.fig text.gb{fill:var(--ink);font-weight:600}.fig text.gi{fill:var(--ink)}
+.lg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mut);margin-top:6px}.lg i{display:inline-block;width:12px;height:12px;border-radius:50%;vertical-align:-1px;margin-right:6px}
+.mae{margin-top:12px}.mae b{display:block;font-size:14px;margin-bottom:4px}.mae small{color:var(--mut);font-weight:400}
+.mr{display:grid;grid-template-columns:96px 1fr 56px;align-items:center;gap:8px;font-size:13px;margin:3px 0}.mr i{display:block;height:12px;border-radius:6px;min-width:2px}.mr i.st{background:var(--mut)}.mr i.ex{background:var(--acc)}.mr em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums}
+.chk{display:flex;align-items:center;gap:8px;font-size:14px;margin:8px 0}.chk input{width:auto;min-height:0}
+.impd input[type=file]{font-size:14px;max-width:100%}
 </style>
 </head>
 <body>
-<header class="top"><div class="in">
+<header class="top"><div class="in wide">
   <div class="bar">
-    <div class="brand"><svg viewBox="0 0 64 64" aria-hidden="true" xmlns:c2pa="http://c2pa.org/manifest"><defs><linearGradient id="hcBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#15394a"/><stop offset="1" stop-color="#08161b"/></linearGradient><radialGradient id="hcEgg" cx=".36" cy=".32" r=".75"><stop offset="0" stop-color="#ffc2ad"/><stop offset=".5" stop-color="#ff6f4f"/><stop offset="1" stop-color="#c9381d"/></radialGradient><linearGradient id="hcLine" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#7cc7d4" stop-opacity=".35"/><stop offset="1" stop-color="#7cc7d4"/></linearGradient></defs><rect width="64" height="64" rx="15" fill="url(#hcBg)"/><rect x=".5" y=".5" width="63" height="63" rx="14.5" fill="none" stroke="#ffffff" stroke-opacity=".14"/><g stroke="#ffffff" stroke-opacity=".07" stroke-width="1"><path d="M8 18H56M8 30H56M8 42H56"/><path d="M20 10V54M36 10V54M52 10V54"/></g><path d="M8 50C14 49 18 46 22.5 42.5S29 37 31 35.5" fill="none" stroke="url(#hcLine)" stroke-width="2.6" stroke-linecap="round"/><circle cx="9" cy="49.8" r="1.7" fill="#7cc7d4" fill-opacity=".55"/><circle cx="16" cy="47.6" r="1.7" fill="#7cc7d4" fill-opacity=".75"/><circle cx="22.5" cy="42.6" r="1.7" fill="#7cc7d4"/><ellipse cx="35" cy="31" rx="9.4" ry="10" fill="url(#hcEgg)"/><ellipse cx="31.6" cy="26.6" rx="3" ry="2.2" fill="#fff" fill-opacity=".55" transform="rotate(-30 31.6 26.6)"/><circle cx="38.2" cy="29.4" r="2.5" fill="#0b1a20"/><circle cx="38.9" cy="28.7" r=".7" fill="#fff" fill-opacity=".8"/><path d="M44 25.5C48 23 51 19.5 54.5 15.5" fill="none" stroke="#ff8a6b" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="0.1 4.2"/><circle cx="55" cy="15" r="3.4" fill="none" stroke="#ff8a6b" stroke-width="1.6"/><circle cx="55" cy="15" r="1.1" fill="#ff8a6b"/><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxMWI5NjMyMy00NmZlLTQ5Y2UtYWYzNS0zYzYzNTkwNzRkNmUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaDSrMBibWpboUalQfa7uCMkAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpmMWRkM2UwMC1jYjZlLTQ5YzQtYTEyZC1kMDYxY2E3ZWNkN2VscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNow29b+IFgG07vz92CwYu56wAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggQ8WYqXIW0jPfEyxKmAmVxubG0BMQWwDgLPShmEZKEdOkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaKljMbpI1c17ZKP5joa6aHsAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIJUa7GmCnPs/mPdOuX4545k6G7yUicJuFdjoT7pXLnf4ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GQcKZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjExYjk2MzIzLTQ2ZmUtNDljZS1hZjM1LTNjNjM1OTA3NGQ2ZS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjQzYTNmNGYwLTEzMGItNGVjMS05YmI3LWMzMDYwNGNhYjM3Y3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBDxZipchbSM98TLEqYCZXG5sbQExBbAOAs9KGYRkoR06JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg55wTF6c7+0GPOyPlaoQt/gWc1IYuuURWTvUp6K6HZWuiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggvl75P4+NqQquWlKsotTQTtfED1fXWmQglIuiF1OypA50Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQB6i3dOainvUa3wgFWsXpQFpsIFcihx3VnVrzt9ikTGi0AYErXG3XcA+LLQ6+iry1o8gtG82cNR6mqaUO6EVZ5Y=</c2pa:manifest></metadata></svg><span>Hatch<em>Cast</em></span></div>
-    <div class="u hu" role="group" aria-label="Thermal unit"><button type="button" data-u="C">CTU · °C</button><button type="button" data-u="F">ATU · °F</button></div>
-  </div>
-  <div class="seg" id="lots" role="group" aria-label="Egg lots" style="margin-top:14px"></div>
-  <div class="hero">
-    <div>
-      <p class="lotname" id="lotline"></p>
-      <p class="big num" id="atu">0</p>
+    <div class="brand"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="hcBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#15394a"/><stop offset="1" stop-color="#08161b"/></linearGradient><radialGradient id="hcEgg" cx=".36" cy=".32" r=".75"><stop offset="0" stop-color="#ffc2ad"/><stop offset=".5" stop-color="#ff6f4f"/><stop offset="1" stop-color="#c9381d"/></radialGradient><linearGradient id="hcLine" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#7cc7d4" stop-opacity=".35"/><stop offset="1" stop-color="#7cc7d4"/></linearGradient></defs><rect width="64" height="64" rx="15" fill="url(#hcBg)"/><rect x=".5" y=".5" width="63" height="63" rx="14.5" fill="none" stroke="#ffffff" stroke-opacity=".14"/><g stroke="#ffffff" stroke-opacity=".07" stroke-width="1"><path d="M8 18H56M8 30H56M8 42H56"/><path d="M20 10V54M36 10V54M52 10V54"/></g><path d="M8 50C14 49 18 46 22.5 42.5S29 37 31 35.5" fill="none" stroke="url(#hcLine)" stroke-width="2.6" stroke-linecap="round"/><circle cx="9" cy="49.8" r="1.7" fill="#7cc7d4" fill-opacity=".55"/><circle cx="16" cy="47.6" r="1.7" fill="#7cc7d4" fill-opacity=".75"/><circle cx="22.5" cy="42.6" r="1.7" fill="#7cc7d4"/><ellipse cx="35" cy="31" rx="9.4" ry="10" fill="url(#hcEgg)"/><ellipse cx="31.6" cy="26.6" rx="3" ry="2.2" fill="#fff" fill-opacity=".55" transform="rotate(-30 31.6 26.6)"/><circle cx="38.2" cy="29.4" r="2.5" fill="#0b1a20"/><circle cx="38.9" cy="28.7" r=".7" fill="#fff" fill-opacity=".8"/><path d="M44 25.5C48 23 51 19.5 54.5 15.5" fill="none" stroke="#ff8a6b" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="0.1 4.2"/><circle cx="55" cy="15" r="3.4" fill="none" stroke="#ff8a6b" stroke-width="1.6"/><circle cx="55" cy="15" r="1.1" fill="#ff8a6b"/></svg><span>Hatch<em>Cast</em></span></div>
+    <div class="ctl">
+      <div class="seg" role="group" aria-label="Thermal unit" id="useg"><button type="button" data-u="C">CTU °C</button><button type="button" data-u="F">ATU °F</button></div>
+      <div class="seg" role="group" aria-label="Display mode" id="tseg"><button type="button" data-t="auto" title="Follow device">Auto</button><button type="button" data-t="dark">Dark</button><button type="button" data-t="hc" title="High contrast">Contrast</button></div>
     </div>
-    <dl class="stats" id="stats"></dl>
   </div>
-  <div class="tl" id="tl" aria-label="Incubation timeline"></div>
-  <div class="leg" id="leg"></div>
-  <p class="alert" id="alert" hidden></p>
+  <nav class="tabs" role="tablist"><button type="button" role="tab" data-v="lots" id="tabL">Lots</button><button type="button" role="tab" data-v="time" id="tabT">Timeline</button><button type="button" role="tab" data-v="res" id="tabR">Experiment</button><a href="#help"><span class="wl">How to use</span><span class="nl">Help</span></a></nav>
+  <p class="tip" id="tip"></p>
 </div></header>
 
-<main><div class="in cols">
-  <div>
-    <section class="card">
-      <h2>Log temperature</h2>
-      <form id="tf">
-        <label>Daily average water temperature
-          <div class="tempin"><input type="number" id="ttemp" step="0.1" inputmode="decimal" required placeholder="8.2">
-          <div class="u" role="group" aria-label="Unit"><button type="button" data-u="C">°C</button><button type="button" data-u="F">°F</button></div></div>
-        </label>
-        <label>Date<input type="date" id="tdate" required></label>
-        <button class="btn" type="submit">Save reading</button>
-        <p class="hint">Saving the same date again replaces it. Readings below 0 °C count as 0.</p>
-      </form>
+<main>
+  <div class="in" id="vLots">
+    <section class="card onb" id="onb" hidden>
+      <h2>Forecast hatch from water temperature</h2>
+      <p class="hint" style="font-size:15px">HatchCast turns one temperature reading a day into hatch and emergence dates for each egg lot.</p>
+      <ol class="steps">
+        <li><div><b>Create an egg lot</b><span>Name, species (chum, Chinook or coho) and the date of egg take or arrival.</span></div></li>
+        <li><div><b>Log the water temperature daily</b><span>Tap the big button at the bottom. It takes about five seconds.</span></div></li>
+        <li><div><b>Read the forecast</b><span>Each lot shows its next milestone date, days left and a likely range.</span></div></li>
+      </ol>
+      <div class="acts"><button class="btn" type="button" id="startBtn">Create my first lot</button><button class="btn g" type="button" id="sampleBtn">Try a sample lot</button></div>
     </section>
-    <section class="card" id="lotcard">
-      <details id="lotd">
-        <summary>Lot settings</summary>
-        <form id="sf" style="margin-top:10px">
-          <label>Lot name<input id="sname" required></label>
-          <div class="two">
-            <label>Species<select id="ssp"><option value="chinook">Chinook salmon</option><option value="chum">Chum salmon</option></select></label>
-            <label>Start date<input type="date" id="sstart" required></label>
-          </div>
-          <div class="two"><label>Stock<input id="sstock" placeholder="Elwha fall"></label><label><span class="ulab">Starting CTU</span><input type="number" id="satu" step="1" inputmode="decimal"></label></div>
-          <p class="hint">Stock-specific milestones (<span class="uname">CTU</span>, start of range). Leave the defaults unless your hatchery uses its own.</p>
-          <div class="three">
-            <label>Eyed<input type="number" id="se" inputmode="decimal"></label>
-            <label>Hatch<input type="number" id="sh" inputmode="decimal"></label>
-            <label>Emergence<input type="number" id="sm" inputmode="decimal"></label>
-          </div>
-          <div class="acts"><button class="btn sm" type="submit">Save settings</button><button class="btn g sm" type="button" id="reset">Use defaults</button><button class="btn g sm" type="button" id="dellot">Delete lot</button></div>
-        </form>
-      </details>
-    </section>
-    <section class="card">
+    <div class="stack" id="cards"></div>
+    <section class="card" style="margin-top:14px">
       <details id="newd">
-        <summary>New egg lot</summary>
+        <summary>+ New egg lot</summary>
         <form id="nf" style="margin-top:10px">
           <label>Lot name<input id="nname" required placeholder="Fall Chinook, Heath stack 3"></label>
           <div class="two">
-            <label>Species<select id="nsp"><option value="chinook">Chinook salmon</option><option value="chum">Chum salmon</option></select></label>
+            <label>Species<select id="nsp"><option value="chinook">Chinook salmon</option><option value="chum">Chum salmon</option><option value="coho">Coho salmon</option></select></label>
             <label>Start date<input type="date" id="nstart" required></label>
           </div>
           <div class="two"><label>Stock (optional)<input id="nstock" placeholder="Elwha fall"></label><label><span class="ulab">Starting CTU</span><input type="number" id="natu" value="0" step="1" inputmode="decimal"></label></div>
-          <p class="hint">0 for your own egg take, or the value supplied with shipped eggs (check whether it is CTU or °F ATU).</p>
-          <button class="btn g" type="submit">Create lot</button>
+          <label>Average egg weight (g, optional)<input type="number" id="negg" step="0.01" min="0" inputmode="decimal" placeholder="e.g. 0.25"></label>
+          <p class="hint">Start at 0 for your own egg take. For shipped eggs, enter the value from the supplier and check whether it is CTU or °F ATU.</p>
+          <button class="btn" type="submit">Create lot</button>
         </form>
       </details>
     </section>
   </div>
-  <div>
-  <section class="card">
-    <h2>Record <span class="pill" id="count"></span></h2>
-    <div class="tw"><table><thead><tr><th>Date</th><th class="n">Temp</th><th class="n"><span class="uname">CTU</span></th><th class="n">Total</th><th></th></tr></thead><tbody id="log"></tbody></table></div>
-    <div class="acts" style="margin-top:14px"><button class="btn sm" id="dl" type="button">Download CSV</button><button class="btn g sm" id="dlall" type="button">Download all lots</button><button class="btn g sm" id="copy" type="button">Copy as CSV</button></div><p class="hint" id="copied" style="margin-top:8px"></p>
-  </section>
-  <section class="card" id="rescard">
-    <h2>Research <span class="pill exp">Experimental</span></h2>
-    <p class="hint">Enter the date this lot actually reached each stage. The tracker compares the standard thermal-unit prediction with a temperature-adjusted model and keeps score.</p>
-    <div class="tw free" style="margin-top:12px"><table class="obs"><thead><tr><th>Stage</th><th>Standard</th><th>Experimental</th><th>Actual date</th></tr></thead><tbody id="obs"></tbody></table></div>
-    <p class="flag" id="flag" hidden></p>
-    <h3>Accuracy scoreboard</h3>
-    <p class="hint">Average days off, positive when the prediction was late. Each lot is scored by models built from the other lots only.</p>
-    <div class="tw free" style="margin-top:10px"><table class="sc"><thead><tr><th>Stock</th><th>Stage</th><th class="n">Lots</th><th class="n">Standard</th><th class="n"><span class="wl">Experimental</span><span class="nl">Exp.</span></th></tr></thead><tbody id="score"></tbody></table></div>
-    <div class="acts" style="margin-top:14px"><button class="btn g sm" id="dlscore" type="button">Download scoreboard CSV</button></div>
-    <details class="about" style="margin-top:12px"><summary>About the experimental model</summary>
-      <p>Linear ATU math assumes every degree counts the same. Beacham and Murray (1990) found salmon embryos follow a power law instead: days to a stage D = A ÷ (T + B), so the units a stage needs shift with temperature. That equals adding up (daily °C + B) until a stock-specific total A is reached.</p>
-      <p>With no records yet, Chinook emergence uses the published values ln A = 6.872 and B = 0.332 (as applied by <a href="https://esajournals.onlinelibrary.wiley.com/doi/full/10.1002/ecs2.4160">Kaylor et al. 2022</a> and the <a href="https://pubs.usgs.gov/of/2018/1056/ofr20181056.pdf">USGS Stream Salmonid Simulator</a>). Other stages, and chum, start once one lot of the same stock has an actual date. With two or more lots, A and B are fitted to your own stock.</p>
-      <p>Source: Beacham, T.D. and Murray, C.B. 1990. Temperature, egg size, and development of embryos and alevins of five species of Pacific salmon: a comparative analysis. Transactions of the American Fisheries Society 119: 927–945.</p>
-    </details>
-  </section>
-  </div>
-</div></main>
 
-<footer><div class="in">
+  <div class="in wide" id="vTime" hidden>
+    <section class="card tlwrap">
+      <h2 style="margin:0 0 4px;font-size:22px">All lots</h2>
+      <p class="hint" style="margin:0 0 12px">Tap a lot to open it.</p>
+      <div class="tl-legend"><span><i class="p"></i>Incubation so far</span><span><i></i>Milestone reached</span><span><i class="b"></i>Forecast range</span><span><i style="width:2px;border-radius:0;background:var(--ink)"></i>Today</span></div>
+      <div class="tlx" id="tlx"></div>
+      <div id="tlrows"></div>
+    </section>
+  </div>
+
+  <div class="in" id="vRes" hidden>
+    <section class="card xcard">
+      <p class="xkick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 18.5A2 2 0 0 0 6.2 21.5h11.6a2 2 0 0 0 1.7-3L14 9V3"/><path d="M7.5 15h9"/></svg>Built-in experiment</p>
+      <h2 style="margin:4px 0 6px;font-size:26px;line-height:1.15">Is a temperature-adjusted model more accurate than standard CTU/ATU math?</h2>
+      <p class="hint" style="font-size:15px">Every lot runs two forecasts side by side. When you record the date a lot actually eyed, hatched or emerged, HatchCast scores both and shows which one was closer.</p>
+      <ol class="steps">
+        <li><div><b>Log temperatures as usual</b><span>Both forecasts update from the same readings.</span></div></li>
+        <li><div><b>Record actual dates</b><span>Tap Record actual dates below, or open a lot's Details. Use the same Stock name for lots of the same stock.</span></div></li>
+        <li><div><b>Watch the scoreboard</b><span>Average days off for each method, by stock and stage. Download it as evidence.</span></div></li>
+      </ol>
+    </section>
+    <section class="card" style="margin-top:14px">
+      <h2 style="margin:0 0 4px;font-size:20px">Lots in the experiment</h2>
+      <p class="hint" style="margin:0 0 10px">Next milestone forecast from each method.</p>
+      <div class="tw free"><table class="xt"><thead><tr><th>Lot</th><th>Next</th><th>Standard</th><th>Experimental</th><th class="n">Actual dates</th><th></th></tr></thead><tbody id="xlots"></tbody></table></div>
+    </section>
+    <section class="card" style="margin-top:14px">
+      <h2 style="margin:0 0 4px;font-size:20px">Accuracy scoreboard</h2>
+      <p class="hint" style="margin:0 0 10px">Average days off. Each lot is scored by models built from the other lots only.</p>
+      <div class="tw free"><table class="sc"><thead><tr><th>Stock</th><th>Stage</th><th class="n">Lots</th><th class="n">Standard</th><th class="n"><span class="wl">Experimental</span><span class="nl">Exp.</span></th></tr></thead><tbody id="score2"></tbody></table></div>
+      <div class="acts"><button class="btn sm" id="xl2" type="button">Download Excel (.xlsx)</button><button class="btn g sm" id="dlscore2" type="button">Scoreboard CSV</button></div>
+      <p class="hint" id="copied2"></p>
+    </section>
+    <section class="card" style="margin-top:14px">
+      <h2 style="margin:0 0 4px;font-size:20px">Predicted vs actual</h2>
+      <p class="hint" style="margin:0 0 6px">Days each method was off for every recorded milestone. Closer to the center line is better.</p>
+      <div class="lg"><span><i style="background:var(--surf);border:2.5px solid var(--mut);box-sizing:border-box"></i>Standard</span><span><i style="background:var(--acc)"></i>Experimental</span></div>
+      <div class="fig" id="g1"><svg aria-label="Days off chart" role="img"></svg></div>
+      <h3 style="margin:16px 0 0;font-size:16px">Average error by stage</h3>
+      <div id="g2"></div>
+    </section>
+  </div>
+
+  <div id="detail" class="detail" hidden>
+    <h4>Readings <span class="tag" id="count"></span></h4>
+    <div class="tw"><table><thead><tr><th>Date</th><th class="n">Temp</th><th class="n"><span class="uname">CTU</span></th><th class="n">Total</th><th></th></tr></thead><tbody id="log"></tbody></table></div>
+    <div class="acts dlg"><button class="btn sm" id="dl" type="button">Download CSV</button><button class="btn g sm" id="xl1" type="button">Excel (.xlsx)</button><button class="btn g sm" id="dlall" type="button">All lots CSV</button><button class="btn g sm" id="copy" type="button">Copy CSV</button></div>
+    <p class="hint" id="copied"></p>
+    <details class="impd" id="impd" style="margin-top:6px"><summary>Import from a temperature logger</summary>
+      <p class="hint">Choose a CSV exported from a HOBO, Onset or similar logger. HatchCast finds the date and temperature columns, detects °F or °C, and turns every reading into one daily average.</p>
+      <input type="file" id="impf" accept=".csv,.txt,text/csv" aria-label="Logger CSV file">
+      <label class="chk"><input type="checkbox" id="impr" checked> Replace days already entered</label>
+      <p class="hint" id="impmsg" aria-live="polite"></p>
+      <div class="acts" id="impacts" hidden style="margin-top:0"><button class="btn sm" type="button" id="impgo">Import days</button><button class="btn g sm" type="button" id="impx">Cancel</button></div>
+    </details>
+    <h4>Thermal units over time</h4>
+    <div class="fig" id="g3"><svg aria-label="Thermal units over time chart" role="img"></svg></div>
+    <div class="lg"><span><i style="background:var(--acc)"></i>Total so far</span><span><i style="background:var(--band);border-radius:2px"></i>Milestone range</span><span><i style="background:var(--ink)"></i>Actual date</span><span>Dashed: forecast</span></div>
+    <h4 id="resH">Experiment <span class="exp">Standard vs experimental</span></h4>
+    <p class="hint">Enter the date this lot actually reached each stage. HatchCast compares the standard prediction with a temperature-adjusted model and keeps score.</p>
+    <div class="tw free" style="margin-top:10px"><table class="obs"><thead><tr><th>Stage</th><th>Standard</th><th>Experimental</th><th>Actual date</th></tr></thead><tbody id="obs"></tbody></table></div>
+    <p class="flag" id="flag" hidden></p>
+    <h4>Eye check</h4>
+    <p class="hint">Log the percent of eggs showing eyes from a sample. The first check at 50% or more sets the actual eyed date, unless you already entered one.</p>
+    <form id="ef" class="two" style="margin-top:8px;align-items:end"><label>Date<input type="date" id="edate"></label><label>% eyed<input type="number" id="epct" min="0" max="100" step="1" inputmode="numeric" placeholder="0–100"></label><button class="btn sm" type="submit" style="grid-column:1/-1;justify-self:start">Save eye check</button></form>
+    <div id="elist"></div>
+    <h4>Accuracy scoreboard</h4>
+    <p class="hint">Average days off, by stock and stage. Each lot is scored by models built from the other lots only.</p>
+    <div class="tw free" style="margin-top:10px"><table class="sc"><thead><tr><th>Stock</th><th>Stage</th><th class="n">Lots</th><th class="n">Standard</th><th class="n"><span class="wl">Experimental</span><span class="nl">Exp.</span></th></tr></thead><tbody id="score"></tbody></table></div>
+    <div class="acts"><button class="btn g sm" id="dlscore" type="button">Download scoreboard CSV</button></div>
+    <details class="about" style="margin-top:8px"><summary>About the experimental model</summary>
+      <p>Standard thermal-unit math assumes every degree counts the same. Beacham and Murray (1990) found salmon embryos follow a power law instead: days to a stage D = A ÷ (T + B), so the units a stage needs shift with temperature. That equals adding up (daily °C + B) until a stock-specific total A is reached.</p>
+      <p>With no records yet, Chinook emergence uses the published values ln A = 6.872 and B = 0.332 (as applied by <a href="https://esajournals.onlinelibrary.wiley.com/doi/full/10.1002/ecs2.4160">Kaylor et al. 2022</a> and the <a href="https://pubs.usgs.gov/of/2018/1056/ofr20181056.pdf">USGS Stream Salmonid Simulator</a>). Other stages, and chum and coho, start once one lot of the same stock has an actual date. With two or more lots, A and B are fitted to your own stock.</p>
+      <p>Whether egg size changes development time is an open question: in chum and coho, egg size had no significant effect on hatching time or yolk absorption time (Beacham, Withler and Morley 1985). HatchCast tests it on your own stocks. When four or more lots of a stock have an egg weight and an actual date, the model also fits an egg-size term: units needed = K − B × days + G × egg weight.</p>
+      <p>Source: Beacham, T.D. and Murray, C.B. 1990. Temperature, egg size, and development of embryos and alevins of five species of Pacific salmon: a comparative analysis. Transactions of the American Fisheries Society 119: 927–945. <a href="https://doi.org/10.1577/1548-8659(1990)119%3C0927:TESADO%3E2.3.CO;2">doi:10.1577/1548-8659(1990)119&lt;0927:TESADO&gt;2.3.CO;2</a></p>
+    </details>
+    <details style="margin-top:4px"><summary>Lot settings</summary>
+      <form id="sf" style="margin-top:8px">
+        <label>Lot name<input id="sname" required></label>
+        <div class="two">
+          <label>Species<select id="ssp"><option value="chinook">Chinook salmon</option><option value="chum">Chum salmon</option><option value="coho">Coho salmon</option></select></label>
+          <label>Start date<input type="date" id="sstart" required></label>
+        </div>
+        <div class="two"><label>Stock<input id="sstock" placeholder="Elwha fall"></label><label><span class="ulab">Starting CTU</span><input type="number" id="satu" step="1" inputmode="decimal"></label></div>
+        <label>Average egg weight (g, optional)<input type="number" id="segg" step="0.01" min="0" inputmode="decimal"></label>
+        <p class="hint">Stock-specific milestones (<span class="uname">CTU</span>, start of range). Leave the defaults unless your hatchery uses its own.</p>
+        <div class="three">
+          <label>Eyed<input type="number" id="se" inputmode="decimal"></label>
+          <label>Hatch<input type="number" id="sh" inputmode="decimal"></label>
+          <label>Emergence<input type="number" id="sm" inputmode="decimal"></label>
+        </div>
+        <div class="acts" style="margin-top:0"><button class="btn sm" type="submit">Save settings</button><button class="btn g sm" type="button" id="reset">Use defaults</button><button class="btn g sm" type="button" id="dellot">Delete lot</button></div>
+      </form>
+    </details>
+  </div>
+</main>
+
+<footer><div class="in wide">
   <span>Created by Michael Stocklin 2026</span>
   <nav><a href="#help">Instructions</a><a href="#terms">Terms</a></nav>
 </div>
-<div class="in"><p class="hint" style="margin-top:8px">Readings are stored only in this browser on this device.</p></div></footer>
+<div class="in wide"><p class="hint">Readings are stored only in this browser on this device. Once the page is open, logging works without a signal.</p></div></footer>
 
-<div class="terms" id="help" role="dialog" aria-modal="true" aria-labelledby="hh"><article>
-  <h2 id="hh">How to use</h2>
-  <p class="hint">HatchCast tracks chum and Chinook eggs from egg take to emergence.</p>
+<button class="btn fab" type="button" id="fab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M10 13.5V4a2 2 0 1 1 4 0v9.5a4 4 0 1 1-4 0z"/><path d="M12 9v6"/></svg>Log today's temp</button>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="shh"><div>
+  <h2 id="shh">Log temperature <button class="x" type="button" id="shx" aria-label="Close">×</button></h2>
+  <div class="chips" id="schips" role="group" aria-label="Egg lot"></div>
+  <form id="tf">
+    <div class="tin"><button type="button" id="tminus" aria-label="Decrease 0.1">−</button><div class="box"><input type="number" id="ttemp" step="0.1" inputmode="decimal" required aria-label="Daily average water temperature"><span class="u" id="tunit">°C</span></div><button type="button" id="tplus" aria-label="Increase 0.1">+</button></div>
+    <div class="drow"><span id="dlabel"></span><button type="button" id="dchg">Change date</button></div>
+    <input type="date" id="tdate" hidden>
+    <button class="btn" type="submit" style="min-height:58px;font-size:17px">Save reading</button>
+    <p class="hint" style="margin:0">Daily average water temperature. Saving a date again replaces it.</p>
+  </form>
+</div></div>
+
+<div class="ov" id="help" role="dialog" aria-modal="true" aria-labelledby="hh"><article>
+  <h2 id="hh">How to use HatchCast</h2>
+  <p class="hint">Track chum, Chinook and coho eggs from egg take to emergence.</p>
   <h3>1. Create an egg lot</h3>
-  <p>Open New egg lot. Enter a name (for example the stock and incubator), the species, and the start date: the day of egg take, or the day shipped eggs arrived. For your own egg take, starting ATUs are 0. For shipped eggs, enter the ATUs the supplier gives.</p>
+  <p>Tap + New egg lot. Enter a name, the species, and the start date: the day of egg take, or the day shipped eggs arrived. Start at 0 for your own egg take; for shipped eggs enter the supplier's value. Try a sample lot first if you want to explore.</p>
   <h3>2. Log the temperature every day</h3>
-  <p>Enter the day's average water temperature and tap Save reading. If you only take a morning and an afternoon reading, use the value halfway between them. Take readings at the same place each day, ideally the incubator inflow. Switch between °C and °F next to the input.</p>
-  <h3>3. Read the dashboard</h3>
-  <p>The large number is the lot's total thermal units, in CTU or °F ATU. Next shows the coming milestone (eyed, hatch or emergence) and its predicted date window. The timeline marks where the lot is today against each milestone range.</p>
-  <h3>4. Fill in missed days</h3>
-  <p>If days are missing, a warning shows how many and roughly how far the total is low. Pick the missed date in the Date field and enter that day's temperature.</p>
-  <h3>5. Fix mistakes</h3>
-  <p>Saving a date again replaces that day's reading. Tap × in the Record to delete a reading. Use Undo in the message at the bottom of the screen to reverse the last change.</p>
-  <h3>6. Set your stock's milestones</h3>
-  <p>Open Lot settings to change the eyed, hatch and emergence ATUs if your hatchery uses its own values for this stock. Use defaults restores the standard ranges.</p>
-  <h3>7. Keep a copy of your records</h3>
-  <p>Readings are stored only in this browser on this device. Use Download CSV regularly to save a file for your hatchery records. It opens in Excel or Google Sheets. Download all lots saves every lot in one file.</p>
-  <h3>8. Record what actually happened</h3>
-  <p>In the Research card, enter the date the lot actually reached eyed, hatch and emergence (for example, 50% hatch). Clear removes a date.</p>
-  <h3>9. Compare the two predictions</h3>
-  <p>Each stage shows the standard ATU date and an experimental, temperature-adjusted date. The experimental model needs at least one finished lot of the same species and stock, except Chinook emergence, which starts from published values. Give lots the same Stock name so they learn from each other.</p>
-  <h3>10. Check the scoreboard</h3>
-  <p>The scoreboard shows the average days each method was off, by stock and stage. Download scoreboard CSV saves every scored milestone for reports and grant evidence.</p>
+  <p>Tap Log today's temp at the bottom of the screen. Pick the lot, enter the day's average water temperature (use the − and + buttons to adjust), and tap Save. The date is already set to today; tap Change date to fill in a missed day. Take readings at the same place each day, ideally the incubator inflow.</p>
+  <h3>3. Read each lot's card</h3>
+  <p>The big date is the predicted day of the next milestone (eyed, hatch or emergence), with the days left beside it. The shaded band shows the likely range, based on the milestone's range and how much the temperature has varied this week. The bar shows progress toward that milestone.</p>
+  <h3>4. Check the status color</h3>
+  <p>Green with a check means on track. Amber with a triangle means drifting: a missed day, no reading for over a day, or a sharp temperature change. Red with a stop sign means the 7-day average is outside the species range (about 4–12 °C for chum and Chinook, 4–13 °C for coho), where forecasts are least reliable and eggs need close watching. In laboratory incubation, no chum embryos survived to hatching at 2 °C, and survival fell at 14 °C, most sharply for coho (Murray and McPhail 1988).</p>
+  <h3>5. See all lots together</h3>
+  <p>Open the Timeline tab to see every lot's incubation so far, reached milestones and forecast ranges on one calendar.</p>
+  <h3>The built-in experiment</h3>
+  <p>Every lot also runs an experiment: a standard CTU/ATU forecast beside a temperature-adjusted one, based on the finding that salmon embryos do not gain the same development from every degree: days to a stage follow a power law of temperature (Beacham and Murray 1990). Each card shows both on its Experiment line. Tap Record actual to enter the dates a lot really eyed, hatched or emerged, and open the Experiment tab to see every lot and the accuracy scoreboard.</p>
+  <h3>6. Readings, research and settings</h3>
+  <p>Tap Details on a lot card to see its readings, delete a reading, download CSV files, record actual milestone dates for the research scoreboard, and change its settings.</p>
+  <h3>Eye check</h3>
+  <p>In Details, log the percent of a sample showing eyes. The first check at 50% or more becomes the lot's actual eyed date for the experiment.</p>
+  <h3>Egg size</h3>
+  <p>Enter the average egg weight in grams when you create a lot, or later in Lot settings. Egg size clearly affects the size of alevins and fry (Beacham and Murray 1990), but in chum and coho it had no significant effect on hatching or yolk absorption time (Beacham, Withler and Morley 1985). HatchCast tests whether it matters for your stocks: once four or more lots of the same stock have egg weights and actual dates, the experimental model adds egg size to its forecast.</p>
+  <h3>Import from a temperature logger</h3>
+  <p>In Details, open Import from a temperature logger and choose the CSV your HOBO, Onset or similar logger exports. HatchCast averages each day's readings, shows a summary, and adds them when you tap Import days.</p>
+  <h3>Graphs and Excel</h3>
+  <p>Each lot's Details shows thermal units over time against the milestone ranges. The Experiment tab charts how many days each method was off and the average error by stage. Download Excel (.xlsx) for a workbook with summary, scoreboard, thermal units, readings and eye checks, with charts built in.</p>
   <h3>Units: CTU or ATU</h3>
-  <p>Use the switch at the top. CTU (Celsius temperature units) adds each day's average °C. ATU in °F adds each day's degrees above 32 °F. One CTU equals 1.8 °F ATUs. Temperature entry, totals, milestones, starting values and predictions all follow the unit you choose, and the tracker remembers it. Downloads always include both.</p>
-  <h3>Water temperature flags</h3>
-  <p>A flag appears when the 7-day average is below about 4 °C or above about 12 °C. In those ranges linear ATU math is least reliable, so watch the eggs closely.</p>
+  <p>CTU (Celsius temperature units) adds each day's average °C. ATU in °F adds each day's degrees above 32 °F. One CTU equals 1.8 °F ATU. Everything follows the unit you choose at the top, and downloads include both.</p>
+  <h3>Display modes</h3>
+  <p>Auto follows your device. Dark is easier at night. Contrast (high contrast) uses black, white and yellow for bright sun or low vision.</p>
+  <h3>References</h3>
+  <p>Murray, C.B. and McPhail, J.D. 1988. Effect of incubation temperature on the development of five species of Pacific salmon (<i>Oncorhynchus</i>) embryos and alevins. Canadian Journal of Zoology 66: 266–273. <a href="https://doi.org/10.1139/z88-038">doi:10.1139/z88-038</a></p>
+  <p>Beacham, T.D., Withler, F.C. and Morley, R.B. 1985. Effect of egg size on incubation time and alevin and fry size in chum salmon (<i>Oncorhynchus keta</i>) and coho salmon (<i>Oncorhynchus kisutch</i>). Canadian Journal of Zoology 63. <a href="https://doi.org/10.1139/z85-125">doi:10.1139/z85-125</a></p>
+  <p>Beacham, T.D. and Murray, C.B. 1990. Temperature, egg size, and development of embryos and alevins of five species of Pacific salmon: a comparative analysis. Transactions of the American Fisheries Society 119: 927–945. <a href="https://doi.org/10.1577/1548-8659(1990)119%3C0927:TESADO%3E2.3.CO;2">doi:10.1577/1548-8659(1990)119&lt;0927:TESADO&gt;2.3.CO;2</a></p>
   <h3>How it is calculated</h3>
-  <p>Each day adds its average temperature in °C as units (below 0 counts as 0). Total = starting ATUs + all daily units. Days to a milestone = (milestone ATUs − total) ÷ average of the last 7 readings. In °F, a unit is the day's °F minus 32, so totals are 1.8 times the °C values. The experimental model adds (daily °C + B) until it reaches a total A; see About the experimental model in the Research card.</p>
-  <div class="acts" style="margin-top:16px"><a class="btn closeO" href="#" style="display:inline-flex;align-items:center;text-decoration:none">Close</a></div>
+  <p>Each day adds its average temperature in °C (below 0 counts as 0). Total = starting value + all daily units. Days to a milestone = (milestone − total) ÷ average of the last 7 readings. The range uses the milestone's low and high values and the 7-day average plus or minus its spread. The experimental model adds (daily °C + B) until a stock-specific total is reached, following the power-law model of Beacham and Murray (1990); it is explained in full under a lot's Details, About the experimental model.</p>
+  <div class="acts"><a class="btn closeO" href="#">Close</a></div>
 </article></div>
 
-<div class="terms" id="terms" role="dialog" aria-modal="true" aria-labelledby="th"><article>
+<div class="ov" id="terms" role="dialog" aria-modal="true" aria-labelledby="th"><article>
   <h2 id="th">Terms of use</h2>
   <p class="hint">Effective 2026</p>
   <h3>Permitted use</h3>
@@ -260,20 +415,20 @@ footer a:hover{color:var(--acc)}
   <h3>Experimental predictions</h3>
   <p>Experimental predictions and the accuracy scoreboard are research features. They are not validated for operational decisions.</p>
   <h3>Default milestones</h3>
-  <p>Default milestones for chum and Chinook salmon are general ranges. Use your own stock-specific values where you have them.</p>
+  <p>Default milestones for chum, Chinook and coho salmon are general ranges. Use your own stock-specific values where you have them.</p>
   <h3>Your data</h3>
   <p>Readings are saved only in your browser on your device. They are not sent anywhere. Clearing browser data deletes them, so download your records regularly.</p>
   <h3>No warranty</h3>
   <p>The tool is provided as is, without warranty of any kind. The creator is not liable for losses arising from its use, including fish losses or missed milestones.</p>
   <p style="margin-top:18px">Created by Michael Stocklin 2026</p>
-  <div class="acts" style="margin-top:16px"><a class="btn closeO" href="#" style="display:inline-flex;align-items:center;text-decoration:none">Close</a></div>
+  <div class="acts"><a class="btn closeO" href="#">Close</a></div>
 </article></div>
 
 <div class="toast" id="toast"><span id="tmsg"></span><button type="button" id="undo">Undo</button></div>
 
 <script>
 {
-const SP={chinook:{name:"Chinook salmon",ms:[[280,280],[480,540],[900,1000]]},chum:{name:"Chum salmon",ms:[[300,350],[475,525],[900,1000]]}};
+const SP={chinook:{name:"Chinook salmon",ms:[[280,280],[480,540],[900,1000]],rng:[4,12]},chum:{name:"Chum salmon",ms:[[300,350],[475,525],[900,1000]],rng:[4,12]},coho:{name:"Coho salmon",ms:[[220,220],[400,500],[700,800]],rng:[4,13]}};
 const NAMES=["Eyed","Hatch","Emergence"];
 const KEY="atu-tracker-v3";
 const pad=n=>String(n).padStart(2,"0");
@@ -285,14 +440,21 @@ const nice=s=>pd(s).toLocaleDateString(undefined,{month:"short",day:"numeric"});
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const $=id=>document.getElementById(id);
 const today=ds(new Date());
+const TIPS=[
+ "<b>CTU</b> is a running total of daily water temperature in °C. 10 days at 8 °C adds 80 CTU.",
+ "<b>ATU (°F)</b> counts each day's degrees above 32 °F. 1 CTU = 1.8 °F ATU.",
+ "Eggs reach each stage at a fairly steady total, which is how HatchCast forecasts the date.",
+ "Warmer water adds units faster, so hatch comes sooner. Cold water slows everything down.",
+ "Log at the same spot each day, ideally the incubator inflow, for the steadiest forecast."];
 
 let st=null;
 try{st=JSON.parse(localStorage.getItem(KEY))}catch(e){}
-if(!st){try{const o=JSON.parse(localStorage.getItem("atu-tracker-v1"));if(o&&Array.isArray(o.lots)){const m={0:"chinook",1:"chum"};const lots=o.lots.filter(l=>l.id!=="s1"&&m[l.sp]).map(l=>({id:l.id,name:l.name,sp:m[l.sp],start:l.start,atu0:l.atu0||0,ms:null,r:l.r||[]}));if(lots.length)st={unit:o.unit||"C",cur:lots[0].id,lots}}}catch(e){}}
 if(!st){try{const o=JSON.parse(localStorage.getItem("atu-tracker-v2"));if(o&&Array.isArray(o.lots)){const lots=o.lots.filter(l=>!/^s\d$/.test(l.id));if(lots.length)st={unit:o.unit||"C",cur:lots[0].id,lots}}}catch(e){}}
 if(!st||!Array.isArray(st.lots))st={unit:"C",cur:null,lots:[]};
+st.view=st.view||"lots";st.theme=st.theme||"auto";st.tip=st.tip||0;
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
 const lot=()=>st.lots.find(l=>l.id===st.cur)||st.lots[0];
+const byId=id=>st.lots.find(l=>l.id===id);
 const msOf=l=>l.ms||SP[l.sp].ms;
 const F=()=>st.unit==="F";
 const fx=v=>F()?v*1.8:v;
@@ -300,12 +462,22 @@ const UN=()=>F()?"ATU °F":"CTU °C";
 const toC=v=>F()?v/1.8:v;
 const r1=v=>Math.round(v*10)/10;
 const tShow=c=>F()?(c*1.8+32).toFixed(1)+"°F":c.toFixed(1)+"°C";
+const plural=(n,w)=>`${n} ${w}${n===1?"":"s"}`;
+
+const root=document.documentElement,viewerTheme=root.getAttribute("data-theme");
+function applyTheme(){
+  root.classList.toggle("hc",st.theme==="hc");
+  if(st.theme==="dark"||st.theme==="hc")root.setAttribute("data-theme","dark");
+  else if(viewerTheme)root.setAttribute("data-theme",viewerTheme);else root.removeAttribute("data-theme");
+}
 
 function calc(l){
   const r=[...l.r].sort((a,b)=>a[0]<b[0]?-1:1);let tot=+l.atu0||0,gaps=0,prev=null;const rows=[];
   for(const[d,t]of r){const u=Math.max(0,t);tot+=u;rows.push({d,t,u,tot});if(prev&&dn(d)-dn(prev)>1)gaps+=dn(d)-dn(prev)-1;prev=d}
   const l7=r.slice(-7).map(x=>Math.max(0,x[1]));const avg=l7.length?l7.reduce((a,b)=>a+b,0)/l7.length:0;
-  return {rows,tot,gaps,avg,last:prev};
+  const l3=r.slice(-3).map(x=>Math.max(0,x[1]));const avg3=l3.length?l3.reduce((a,b)=>a+b,0)/l3.length:0;
+  const sd=l7.length>1?Math.sqrt(l7.reduce((a,b)=>a+(b-avg)**2,0)/(l7.length-1)):0;
+  return {rows,tot,gaps,avg,avg3,sd,last:prev};
 }
 
 const PUB={chinook:{2:{lnA:6.872,B:0.332}}};
@@ -314,22 +486,137 @@ const grp=l=>l.sp+"|"+(l.stock||"").trim().toLowerCase();
 const stockName=l=>(l.stock||"").trim()||"(no stock)";
 function model(l,m){
   const pub=(PUB[l.sp]||{})[m],B0=pub?pub.B:0;
-  const pts=st.lots.filter(x=>x.id!==l.id&&grp(x)===grp(l)&&x.obs&&x.obs[m]).map(x=>{let S=+x.atu0||0,n=0;for(const r of calc(x).rows)if(r.d<=x.obs[m]){S+=r.u;n++}return {S,n}}).filter(p=>p.n>0);
+  const pts=st.lots.filter(x=>x.id!==l.id&&grp(x)===grp(l)&&x.obs&&x.obs[m]).map(x=>{let S=+x.atu0||0,n=0;for(const r of calc(x).rows)if(r.d<=x.obs[m]){S+=r.u;n++}return {S,n,w:+x.egg||0}}).filter(p=>p.n>0);
+  const pw=pts.filter(p=>p.w>0);
+  if(+l.egg>0&&pw.length>=4){const f=lsq(pw.map(p=>[1,-p.n,p.w]),pw.map(p=>p.S));
+    if(f){const[K,B,G]=f,Ke=K+G*l.egg;if(B>=-3&&B<=10&&Ke>0)return {K:Ke,B,src:`fitted to ${pw.length} lots + egg size`}}}
   if(pts.length>=2){
     const mn=pts.reduce((a,p)=>a+p.n,0)/pts.length,mS=pts.reduce((a,p)=>a+p.S,0)/pts.length;
     const vn=pts.reduce((a,p)=>a+(p.n-mn)**2,0);
     if(vn>0){const slope=pts.reduce((a,p)=>a+(p.n-mn)*(p.S-mS),0)/vn,B=-slope,K=mS-slope*mn;
       if(B>=-3&&B<=10&&K>0)return {K,B,src:`fitted to ${pts.length} lots`}}
   }
-  if(pts.length){const K=pts.reduce((a,p)=>a+p.S+B0*p.n,0)/pts.length;return {K,B:B0,src:`tuned to ${pts.length} lot${pts.length>1?"s":""}`}}
+  if(pts.length){const K=pts.reduce((a,p)=>a+p.S+B0*p.n,0)/pts.length;return {K,B:B0,src:`tuned to ${plural(pts.length,"lot")}`}}
   if(pub)return {K:Math.exp(pub.lnA),B:pub.B,src:"published"};
   return null;
 }
+function lsq(X,y){const k=X[0].length,A=[...Array(k)].map((_,i)=>[...Array(k)].map((_,j)=>X.reduce((s,r)=>s+r[i]*r[j],0)).concat(X.reduce((s,r,n)=>s+r[i]*y[n],0)));
+  for(let i=0;i<k;i++){let p=i;for(let r=i+1;r<k;r++)if(Math.abs(A[r][i])>Math.abs(A[p][i]))p=r;[A[i],A[p]]=[A[p],A[i]];if(Math.abs(A[i][i])<1e-9)return null;
+    for(let r=0;r<k;r++)if(r!==i){const f=A[r][i]/A[i][i];for(let c=i;c<=k;c++)A[r][c]-=f*A[i][c]}}
+  return A.map((r,i)=>r[k]/r[i])}
 function dateAt(l,K,B){
   const c=calc(l);let e=+l.atu0||0;if(e>=K)return l.start;
   for(const r of c.rows){e+=r.u+B;if(e>=K)return r.d}
   if(!c.rows.length||c.avg+B<=0)return null;
   return addD(c.last,Math.ceil((K-e)/(c.avg+B)));
+}
+function reachedOn(l,m,thr){
+  if(l.obs&&l.obs[m])return l.obs[m];
+  let e=+l.atu0||0;if(e>=thr)return l.start;
+  for(const r of calc(l).rows){e+=r.u;if(e>=thr)return r.d}
+  return null;
+}
+// forecast for every stage with an uncertainty band
+function fc(l){
+  const c=calc(l),ms=msOf(l),base=c.last||today,sp=Math.max(.3,c.sd);
+  const fast=c.avg+sp,slow=Math.max(.3,c.avg-sp);
+  const stages=ms.map((m,i)=>{
+    const rd=reachedOn(l,i,m[0]),obs=l.obs&&l.obs[i];
+    if(obs||c.tot>=m[1])return {i,reached:rd||base,done:true};
+    if(c.avg<=0)return {i,reached:rd,none:true,win:c.tot>=m[0]};
+    const win=c.tot>=m[0];
+    const lo=win?rd:addD(base,Math.max(0,Math.ceil((m[0]-c.tot)/fast)));
+    const hi=addD(base,Math.max(0,Math.ceil((m[1]-c.tot)/slow)));
+    const mid=addD(base,Math.max(0,Math.round((MID(m)-c.tot)/c.avg)));
+    return {i,reached:win?rd:null,win,lo,mid:mid<lo?lo:mid,hi};
+  });
+  const nx=stages.find(s=>!s.done);
+  // status
+  const behind=c.last?dn(today)-dn(c.last):null;let status="ok",why="On track",notes=[];
+  if(!c.rows.length){status="warn";why="Needs readings";notes.push("Log a temperature to start the forecast.")}
+  else{
+    if(c.gaps)notes.push(`${plural(c.gaps,"day")} missing; the total may be low by about ${Math.round(fx(c.gaps*c.avg))}.`);
+    if(behind>1)notes.push(`Last reading ${behind} days ago.`);
+    if(Math.abs(c.avg3-c.avg)>1.5)notes.push(`Temperature is shifting: last 3 days average ${tShow(c.avg3)} vs ${tShow(c.avg)} for the week.`);
+    if(notes.length){status="warn";why="Drifting"}
+    const rg=SP[l.sp].rng;if(c.avg<rg[0]||c.avg>rg[1]){status="bad";why="Outside range";notes.unshift(`7-day average ${tShow(c.avg)} is outside about ${tShow(rg[0])}–${tShow(rg[1])} for ${SP[l.sp].name.split(" ")[0].toLowerCase()}. Forecasts are least reliable here; watch the eggs closely.`)}
+  }
+  return {c,ms,stages,nx,status,why,notes,behind};
+}
+const ICON={
+ ok:'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="var(--surf)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+ warn:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5L22.5 21H1.5z" fill="currentColor" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5"/><path d="M12 9v5.5" stroke="var(--surf)" stroke-width="2.6" stroke-linecap="round"/><circle cx="12" cy="18" r="1.5" fill="var(--surf)"/></svg>',
+ bad:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2h8l6 6v8l-6 6H8l-6-6V8z" fill="currentColor"/><path d="M8.5 8.5l7 7M15.5 8.5l-7 7" stroke="var(--surf)" stroke-width="2.6" stroke-linecap="round"/></svg>'};
+const pill=(s,w)=>`<span class="pill s-${s}">${ICON[s]}${esc(w)}</span>`;
+
+function xrow(l,f){
+  const nx=f.nx,rec=[0,1,2].filter(m=>(l.obs||{})[m]).length;let t;
+  if(nx&&!nx.none){const md=model(l,nx.i),px=md?dateAt(l,md.K,md.B):null,pa=nx.mid;
+    t=`<span class="k">Experiment · ${NAMES[nx.i]}</span><span class="v"><span>Standard <b>${pa?nice(pa):"—"}</b></span><span>Experimental <b>${px?nice(px):"needs 1 finished lot"}</b></span></span>`}
+  else t=`<span class="k">Experiment</span><span class="v"><span>${rec?plural(rec,"actual date")+" recorded":"Record actual dates to score the forecasts"}</span></span>`;
+  return `<div class="xr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 18.5A2 2 0 0 0 6.2 21.5h11.6a2 2 0 0 0 1.7-3L14 9V3"/><path d="M7.5 15h9"/></svg><span class="t">${t}</span><button type="button" data-xp="${esc(l.id)}">Record actual</button></div>`;
+}
+function card(l){
+  const f=fc(l),c=f.c,nx=f.nx,ms=f.ms,sel=st.open===l.id;
+  let fcHtml="";
+  if(!nx){fcHtml=`<div class="fc"><div><div class="lab">All milestones reached</div><div class="date">Emerged</div></div><div class="left"><b>✓</b><span>ready to pond</span></div></div>`}
+  else if(nx.none){fcHtml=`<div class="fc"><div><div class="lab">Next: ${NAMES[nx.i]}</div><div class="date" style="font-size:26px">Log a reading</div></div></div>`}
+  else{
+    const left=dn(nx.mid)-dn(today);
+    const md=model(l,nx.i),px=md?dateAt(l,md.K,md.B):null;
+    fcHtml=`<div class="fc"><div><div class="lab">${nx.win?NAMES[nx.i]+" window open":"Next: "+NAMES[nx.i]}</div><div class="date">${nice(nx.mid)}</div></div>
+      <div class="left"><b>${left<=0?"now":left}</b><span>${left<=0?"in window":left===1?"day left":"days left"}</span></div>
+      <p class="likely">Likely ${nice(nx.lo)} – ${nice(nx.hi)}${px?` <small>· experimental ${nice(px)}</small>`:""}</p></div>`;
+    // band strip: today .. hi
+    const span=Math.max(14,dn(nx.hi)-dn(today)+Math.ceil((dn(nx.hi)-dn(today))*.12)+2),P=d=>Math.max(0,Math.min(100,(dn(d)-dn(today))/span*100));
+    const a=P(nx.lo),b=P(nx.hi);
+    fcHtml+=`<div class="strip" aria-label="Forecast range ${nice(nx.lo)} to ${nice(nx.hi)}"><div class="ax"></div><div class="bd" style="left:${a}%;width:${Math.max(1.5,b-a)}%"></div><div class="md" style="left:${P(nx.mid)}%"></div><div class="nw" style="left:0%;margin-left:0"></div><span class="tk l" style="left:0">Today</span><span class="tk r" style="left:100%">${nice(addD(today,span))}</span></div>`;
+    const lo=nx.win?ms[nx.i][0]:(nx.i?ms[nx.i-1][0]:0),hi=nx.win?ms[nx.i][1]:ms[nx.i][0];
+    const pct=Math.max(0,Math.min(100,(c.tot-Math.min(lo,c.tot))/(hi-Math.min(lo,c.tot)||1)*100));
+    const pctT=Math.max(0,Math.min(100,(c.tot-lo)/((hi-lo)||1)*100));
+    fcHtml+=`<div class="pg"><div class="row"><span>${nx.win?"Through the "+NAMES[nx.i].toLowerCase()+" window":"Progress to "+NAMES[nx.i].toLowerCase()}</span><span><b>${Math.round(fx(c.tot))}</b> / ${Math.round(fx(hi))} ${F()?"ATU":"CTU"}</span></div><div class="pb" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(pctT)}"><i style="width:${pctT}%"></i></div></div>`;
+  }
+  const days=Math.max(0,dn(c.last&&c.last>today?c.last:today)-dn(c.rows.length&&c.rows[0].d<l.start?c.rows[0].d:l.start));
+  const meta=`<div class="meta"><span>Total <b>${Math.round(fx(c.tot)).toLocaleString()} ${F()?"ATU":"CTU"}</b></span><span>7-day avg <b>${c.avg?tShow(c.avg):"—"}</b></span><span>Day <b>${days}</b></span></div>`;
+  const notes=f.notes.map(n=>`<p class="note${f.status==="bad"?" bad":""}">${esc(n)}</p>`).join("");
+  return `<article class="lc${sel?" sel":""}" data-id="${esc(l.id)}">
+    <div class="lh"><div><h3>${esc(l.name)}${l.sample?'<span class="tag">Sample</span>':""}</h3><p class="sub">${SP[l.sp].name}${l.stock?" · "+esc(l.stock):""}</p></div>${pill(f.status,f.why)}</div>
+    ${fcHtml}${meta}${notes}${xrow(l,f)}
+    <div class="acts"><button class="btn sm" type="button" data-log="${esc(l.id)}">Log temp</button><button class="btn g sm" type="button" data-open="${esc(l.id)}" aria-expanded="${sel}">${sel?"Hide details":"Details & readings"}</button></div>
+  </article>`;
+}
+
+function renderDetail(l){
+  const det=$("detail");
+  if(!l||st.open!==l.id||st.view!=="lots"){det.hidden=true;document.body.appendChild(det);return}
+  const host=document.querySelector(`.lc[data-id="${CSS.escape(l.id)}"]`);if(!host){det.hidden=true;return}
+  host.appendChild(det);det.hidden=false;
+  const c=calc(l),ms=msOf(l);
+  $("count").textContent=plural(c.rows.length,"reading");
+  $("log").innerHTML=c.rows.slice().reverse().map(r=>`<tr><td>${nice(r.d)}</td><td class="n">${tShow(r.t)}</td><td class="n">${fx(r.u).toFixed(1)}</td><td class="n">${Math.round(fx(r.tot)).toLocaleString()}</td><td class="n"><button class="x" type="button" data-d="${r.d}" aria-label="Delete ${nice(r.d)}">×</button></td></tr>`).join("")||`<tr><td colspan="5">No readings yet.</td></tr>`;
+  $("obs").innerHTML=[0,1,2].map(m=>{const pa=dateAt(l,MID(ms[m]),0),md=model(l,m),px=md?dateAt(l,md.K,md.B):null,a=(l.obs||{})[m]||"";
+    return `<tr><td><b>${NAMES[m]}</b></td><td data-l="Standard">${pa?nice(pa):"—"}${a&&pa?`<span class="off">${sd(dn(pa)-dn(a))}</span>`:""}</td><td data-l="Experimental">${px?nice(px):"—"}<span class="off">${md?esc(md.src):"needs 1 finished lot"}${a&&px?" · "+sd(dn(px)-dn(a)):""}</span></td><td data-l="Actual date"><input type="date" data-m="${m}" value="${esc(a)}" aria-label="Actual ${NAMES[m]} date">${a?` <button class="x" type="button" data-clr="${m}" aria-label="Clear ${NAMES[m]} date">×</button>`:""}</td></tr>`}).join("");
+  const fl=$("flag");
+  const rg=SP[l.sp].rng;if(c.avg&&c.avg<rg[0]){fl.hidden=false;fl.textContent=`Cold water: the 7-day average is ${tShow(c.avg)}. Below about ${tShow(rg[0])}, linear thermal-unit math tends to overestimate development time, so standard dates may run late.`}
+  else if(c.avg>rg[1]){fl.hidden=false;fl.textContent=`Warm water: the 7-day average is ${tShow(c.avg)}. Above about ${tShow(rg[1])}, eggs tend to need more thermal units than in moderate water, so standard dates may run early. Survival risk also rises.`}
+  else fl.hidden=true;
+  $("score").innerHTML=scoreHtml();
+  $("sname").value=l.name;$("sstock").value=l.stock||"";$("ssp").value=l.sp;$("sstart").value=l.start;$("satu").value=r1(fx(+l.atu0||0));$("segg").value=l.egg||"";
+  $("se").value=Math.round(fx(ms[0][0]));$("sh").value=Math.round(fx(ms[1][0]));$("sm").value=Math.round(fx(ms[2][0]));
+  renderEyes(l);requestAnimationFrame(drawG3);
+}
+function scoreHtml(){
+  const rows=scoreRows(),g={};
+  for(const r of rows){const k=grp(r.l)+"|"+r.m;(g[k]=g[k]||{name:`${SP[r.l.sp].name.split(" ")[0]} · ${stockName(r.l)}`,m:r.m,n:0,a:[],x:[]});g[k].n++;if(r.ea!==null)g[k].a.push(Math.abs(r.ea));if(r.ex!==null)g[k].x.push(Math.abs(r.ex))}
+  const avg=a=>a.length?(a.reduce((s,v)=>s+v,0)/a.length).toFixed(1)+" d":"—";
+  const keys=Object.keys(g);
+  return keys.length?keys.map(k=>`<tr><td>${esc(g[k].name)}</td><td>${NAMES[g[k].m]}</td><td class="n">${g[k].n}</td><td class="n">${avg(g[k].a)}</td><td class="n">${avg(g[k].x)}</td></tr>`).join(""):`<tr><td colspan="5">No actual dates yet. Record one on any lot to start scoring.</td></tr>`;
+}
+function renderRes(){
+  $("score2").innerHTML=scoreHtml();requestAnimationFrame(drawG1);
+  $("xlots").innerHTML=st.lots.length?st.lots.map(l=>{const f=fc(l),nx=f.nx,ms=msOf(l),rec=[0,1,2].filter(m=>(l.obs||{})[m]).length;
+    let pa=null,px=null,src="";if(nx&&!nx.none){pa=nx.mid;const md=model(l,nx.i);if(md){px=dateAt(l,md.K,md.B);src=md.src}else src="needs 1 finished lot"}
+    return `<tr><td><b>${esc(l.name)}</b><span class="off">${SP[l.sp].name}${l.stock?" · "+esc(l.stock):""}${l.egg?" · "+l.egg+" g egg":""}${lastEye(l)!==null?" · "+lastEye(l)+"% eyed":""}</span></td><td data-l="Next">${nx?NAMES[nx.i]:"Emerged"}</td><td data-l="Standard">${pa?nice(pa):"—"}</td><td data-l="Experimental">${px?nice(px):"—"}<span class="off">${esc(src)}</span></td><td class="n" data-l="Actual dates">${rec} of 3</td><td><button class="btn g sm" type="button" data-xp="${esc(l.id)}">Record actual</button></td></tr>`}).join(""):`<tr><td colspan="6">No lots yet. Create one on the Lots tab.</td></tr>`;
 }
 function scoreRows(){
   const out=[];
@@ -341,72 +628,47 @@ function scoreRows(){
   return out;
 }
 const sd=v=>v===null?"—":(v>0?"+":"")+v+" d";
-function renderResearch(l,c){
-  const ms=msOf(l);
-  $("obs").innerHTML=[0,1,2].map(m=>{const pa=dateAt(l,MID(ms[m]),0),md=model(l,m),px=md?dateAt(l,md.K,md.B):null,a=(l.obs||{})[m]||"";
-    return `<tr><td><b>${NAMES[m]}</b></td><td data-l="Standard">${pa?nice(pa):"—"}${a&&pa?`<span class="off">${sd(dn(pa)-dn(a))}</span>`:""}</td><td data-l="Experimental">${px?nice(px):"—"}<span class="off">${md?esc(md.src):"needs 1 finished lot"}${a&&px?" · "+sd(dn(px)-dn(a)):""}</span></td><td data-l="Actual date"><input type="date" data-m="${m}" value="${esc(a)}" aria-label="Actual ${NAMES[m]} date">${a?` <button class="x" type="button" data-clr="${m}" aria-label="Clear ${NAMES[m]} date">×</button>`:""}</td></tr>`}).join("");
-  const fl=$("flag");
-  if(c.avg&&c.avg<4){fl.hidden=false;fl.textContent=`Cold water: the 7-day average is ${tShow(c.avg)}. Below about 4 °C, linear thermal-unit math tends to overestimate development time, so standard dates may run late.`}
-  else if(c.avg>12){fl.hidden=false;fl.textContent=`Warm water: the 7-day average is ${tShow(c.avg)}. Above about 12 °C, eggs tend to need more thermal units than in moderate water, so standard dates may run early. Survival risk also rises.`}
-  else fl.hidden=true;
-  const rows=scoreRows(),g={};
-  for(const r of rows){const k=grp(r.l)+"|"+r.m;(g[k]=g[k]||{name:`${SP[r.l.sp].name.split(" ")[0]} · ${stockName(r.l)}`,m:r.m,n:0,a:[],x:[]});g[k].n++;if(r.ea!==null)g[k].a.push(Math.abs(r.ea));if(r.ex!==null)g[k].x.push(Math.abs(r.ex))}
-  const avg=a=>a.length?(a.reduce((s,v)=>s+v,0)/a.length).toFixed(1)+" d":"—";
-  const keys=Object.keys(g);
-  $("score").innerHTML=keys.length?keys.map(k=>`<tr><td>${esc(g[k].name)}</td><td>${NAMES[g[k].m]}</td><td class="n">${g[k].n}</td><td class="n">${avg(g[k].a)}</td><td class="n">${avg(g[k].x)}</td></tr>`).join(""):`<tr><td colspan="5">No actual dates yet. Enter one above to start scoring.</td></tr>`;
-  return c.avg<4&&c.avg>0?"cold":c.avg>12?"warm":"";
+
+function renderTimeline(){
+  if(!st.lots.length){$("tlx").innerHTML="";$("tlrows").innerHTML=`<p class="hint">No lots yet. Create one on the Lots tab.</p>`;return}
+  const F_=st.lots.map(l=>({l,f:fc(l)}));
+  let a=Infinity,b=-Infinity;
+  for(const {l,f} of F_){a=Math.min(a,dn(l.start));b=Math.max(b,dn(today)+7);for(const s of f.stages){for(const d of [s.reached,s.hi])if(d)b=Math.max(b,dn(d))}}
+  b=Math.min(b,a+400);const span=Math.max(14,b-a+4),P=d=>Math.max(0,Math.min(100,(dn(d)-a)/span*100));
+  const d0=new Date(Date.UTC(1970,0,1+a)),ticks=[];
+  for(let y=d0.getUTCFullYear(),m=d0.getUTCMonth()+1;;m++){const t=Date.UTC(y,m,1)/864e5;if(t>a+span)break;ticks.push(t)}
+  const stp=Math.max(1,Math.ceil(ticks.length/(($("tlx").clientWidth||600)<520?5:12)));
+  $("tlx").innerHTML=ticks.filter((t,i)=>i%stp===0).map(t=>{const d=new Date(t*864e5);return `<span style="left:${(t-a)/span*100}%">${d.toLocaleDateString(undefined,{month:"short",timeZone:"UTC"})}</span>`}).join("");
+  const T=P(today);
+  const TW=Math.max(200,($("tlx").clientWidth||600)),CW=6.6/TW*100;
+  $("tlrows").innerHTML=F_.map(({l,f})=>{
+    const c=f.c,lastP=P(c.last||l.start);let edge=-1e9,two=false;
+    const place=(x,txt)=>{const w=txt.length*CW+1.5;let lo=false;if(x-w/2<edge){lo=true;two=true}else edge=x+w/2;return lo};
+    let h=`<div class="base" style="left:${P(l.start)}%;right:0"></div><div class="done" style="left:${P(l.start)}%;width:${Math.max(.5,lastP-P(l.start))}%"></div><div class="td" style="left:${T}%"></div>`;
+    for(const s of f.stages){const lab=NAMES[s.i];
+      const L=(x)=>{const cx=Math.max(lab.length*CW/2,Math.min(100-lab.length*CW/2,x));return `<span class="lb${place(cx,lab)?" lo":""}" style="left:${cx}%">${lab}</span>`};
+      if(s.done||(s.reached&&!s.lo)){if(s.reached)h+=`<div class="dt" style="left:${P(s.reached)}%" title="${NAMES[s.i]} ${nice(s.reached)}"></div>`+L(P(s.reached))}
+      else if(s.lo){const x=P(s.lo),y=P(s.hi);h+=`<div class="bd" style="left:${x}%;width:${Math.max(.8,y-x)}%" title="${NAMES[s.i]} ${nice(s.lo)} – ${nice(s.hi)}"></div>`+L((x+y)/2)}}
+    const nx=f.nx,sub=nx&&nx.mid?`${NAMES[nx.i]} ${nice(nx.mid)}`:nx?"Needs readings":"Emerged";
+    return `<div class="tlr" data-go="${esc(l.id)}" role="button" tabindex="0" aria-label="Open ${esc(l.name)}"><div class="nm"><span class="s-${f.status}">${ICON[f.status]}</span><span>${esc(l.name)}<small>${esc(sub)}</small></span></div><div class="trk${two?" two":""}">${h}</div></div>`}).join("");
 }
 
 function render(){
-  const l=lot();
-  $("lotcard").hidden=!l;$("rescard").hidden=!l;
-  if(!l){
-    $("lots").innerHTML=`<a href="#help" class="helpl">How to use</a>`;
-    $("lotline").textContent="No egg lots yet";
-    $("atu").innerHTML=`0<span>${UN()}</span>`;
-    $("stats").innerHTML=`<div class="stat" style="grid-column:1/-1"><dt>Get started</dt><dd class="a">Create your first egg lot below</dd></div>`;
-    $("tl").innerHTML="";$("tl").hidden=true;$("leg").innerHTML="";$("alert").hidden=true;$("count").textContent="0 readings";
-    $("log").innerHTML=`<tr><td colspan="5">No readings yet. Create an egg lot, then log today's temperature.</td></tr>`;
-    document.querySelectorAll(".u button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.u===st.unit));
-    document.querySelectorAll(".ulab").forEach(x=>x.textContent=F()?"Starting ATU (°F)":"Starting CTU (°C)");
-    $("newd").open=true;return;
-  }
-  st.cur=l.id;$("tl").hidden=false;
-  $("lots").innerHTML=st.lots.map(x=>`<button type="button" data-id="${esc(x.id)}" aria-pressed="${x.id===l.id}">${esc(x.name)}</button>`).join("")+`<a href="#help" class="helpl">How to use</a>`;
-  document.querySelectorAll(".u button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.u===st.unit));
-  const c=calc(l),ms=msOf(l),base=c.last||today;
-  $("lotline").textContent=`${SP[l.sp].name} · ${l.name}`;
-  $("atu").innerHTML=`${Math.round(fx(c.tot)).toLocaleString()}<span>${UN()}</span>`;
-  const pred=ms.map(m=>c.tot>=m[1]?{done:true}:c.tot>=m[0]?{win:true}:c.avg>0?{lo:addD(base,Math.ceil((m[0]-c.tot)/c.avg)),hi:addD(base,Math.ceil((m[1]-c.tot)/c.avg))}:{});
-  const ui=pred.findIndex(p=>!p.done),up=pred[ui];
-  let nx="Complete",nd="Ready to pond";
-  if(up){nx=NAMES[ui];nd=up.win?"In window now":up.lo?(up.lo===up.hi?nice(up.lo):`${nice(up.lo)} – ${nice(up.hi)}`):"Log a reading"}
-  let xs="";if(up&&!(l.obs||{})[ui]){const md=model(l,ui),px=md?dateAt(l,md.K,md.B):null;if(px)xs=`Experimental: ${nice(px)}`}
-  const first=c.rows.length?c.rows[0].d:l.start,lastD=c.last&&c.last>today?c.last:today,days=dn(lastD)-dn(first<l.start?first:l.start);
-  $("stats").innerHTML=[["Next: "+nx,nd,"a"],["7-day average",c.avg?tShow(c.avg):"—",""],["Days incubating",String(Math.max(0,days)),""]].map((s,i)=>`<div class="stat"><dt>${esc(s[0])}</dt><dd class="${s[2]}">${esc(s[1])}${i===0&&xs?`<small>${esc(xs)}</small>`:""}</dd></div>`).join("");
-  const max=ms[2][1]*1.04,pct=v=>Math.max(0,Math.min(100,v/max*100));
-  const st2=p=>p.done?"reached":p.win?"in window":p.lo?nice(p.lo):"—";let leg="";
-  let h=`<div class="rail"></div><div class="fill" style="width:${pct(c.tot)}%"></div>`;
-  ms.forEach((m,i)=>{
-    const p=pred[i],w=Math.max(1.2,pct(m[1])-pct(m[0]));
-    h+=`<div class="zone${p.done||p.win?" done":""}" style="left:${pct(m[0])}%;width:${w}%"></div>`;
-    const x=i===2?pct(m[1]):pct((m[0]+m[1])/2);
-    h+=`<div class="ms${i===2?" r":""}" style="left:${x}%"><b>${NAMES[i]}</b>${Math.round(fx(m[0]))}${m[1]>m[0]?"–"+Math.round(fx(m[1])):""} · ${st2(p)}</div>`;
-    leg+=`<div><b>${NAMES[i]}</b>${Math.round(fx(m[0]))}${m[1]>m[0]?"–"+Math.round(fx(m[1])):""}<br>${st2(p)}</div>`;
-  });
-  h+=`<div class="dot" style="left:${pct(c.tot)}%"></div><div class="now" style="left:${Math.min(94,Math.max(5,pct(c.tot)))}%">Today</div>`;
-  $("tl").innerHTML=h;$("leg").innerHTML=leg;
-  const behind=c.last?dn(today)-dn(c.last):0,msg=[];
-  if(c.gaps)msg.push(`${c.gaps} day${c.gaps>1?"s":""} missing in the record; total may be low by about ${Math.round(fx(c.gaps*c.avg))}.`);
-  if(behind>1)msg.push(`Last reading ${behind} days ago.`);
-  const fk=renderResearch(l,c);if(fk)msg.push(fk==="cold"?"Cold water: standard dates may run late.":"Warm water: standard dates may run early.");
-  $("alert").hidden=!msg.length;$("alert").textContent=msg.join(" ");
-  $("count").textContent=`${c.rows.length} reading${c.rows.length===1?"":"s"}`;
-  $("log").innerHTML=c.rows.slice().reverse().map(r=>`<tr><td>${nice(r.d)}</td><td class="n">${tShow(r.t)}</td><td class="n">${fx(r.u).toFixed(1)}</td><td class="n">${Math.round(fx(r.tot)).toLocaleString()}</td><td class="n"><button class="x" type="button" data-d="${r.d}" aria-label="Delete ${nice(r.d)}">×</button></td></tr>`).join("")||`<tr><td colspan="5">No readings yet. Log today's temperature to start.</td></tr>`;
-  $("ttemp").placeholder=F()?"46.8":"8.2";
-  $("sname").value=l.name;$("sstock").value=l.stock||"";$("ssp").value=l.sp;$("sstart").value=l.start;$("satu").value=r1(fx(+l.atu0||0));
-  $("se").value=Math.round(fx(ms[0][0]));$("sh").value=Math.round(fx(ms[1][0]));$("sm").value=Math.round(fx(ms[2][0]));
-  document.querySelectorAll(".ulab").forEach(x=>x.textContent=F()?"Starting ATU (°F)":"Starting CTU (°C)");document.querySelectorAll(".uname").forEach(x=>x.textContent=F()?"°F ATU":"CTU");
+  applyTheme();
+  document.querySelectorAll("#useg button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.u===st.unit));
+  document.querySelectorAll("#tseg button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.t===st.theme));
+  $("tabL").setAttribute("aria-selected",st.view==="lots");$("tabT").setAttribute("aria-selected",st.view==="time");$("tabR").setAttribute("aria-selected",st.view==="res");
+  $("vLots").hidden=st.view!=="lots";$("vTime").hidden=st.view!=="time";$("vRes").hidden=st.view!=="res";
+  $("tip").innerHTML=`<span>${TIPS[st.tip%TIPS.length]}</span><button type="button" id="tipn">Next tip</button>`;
+  document.querySelectorAll(".ulab").forEach(x=>x.textContent=F()?"Starting ATU (°F)":"Starting CTU (°C)");
+  document.querySelectorAll(".uname").forEach(x=>x.textContent=F()?"ATU":"CTU");
+  $("onb").hidden=!!st.lots.length;
+  $("fab").hidden=!st.lots.length;
+  const det=$("detail");document.body.appendChild(det);det.hidden=true;
+  $("cards").innerHTML=st.lots.map(card).join("");
+  if(st.view==="lots")renderDetail(byId(st.open));
+  if(st.view==="time")renderTimeline();
+  if(st.view==="res")renderRes();
 }
 
 $("tdate").value=today;$("nstart").value=today;
@@ -414,64 +676,295 @@ let undoFn=null,tt;
 function toast(m,fn){undoFn=fn;$("tmsg").textContent=m;$("undo").style.display=fn?"":"none";$("toast").style.display="flex";clearTimeout(tt);tt=setTimeout(()=>{$("toast").style.display="none";undoFn=null},6000)}
 $("undo").addEventListener("click",()=>{if(undoFn){undoFn();save();render()}$("toast").style.display="none"});
 
-$("lots").addEventListener("click",e=>{const b=e.target.closest("button");if(b){st.cur=b.dataset.id;save();render()}});
-document.querySelectorAll(".u button").forEach(b=>b.addEventListener("click",()=>{st.unit=b.dataset.u;save();render()}));
-$("tf").addEventListener("submit",e=>{
-  e.preventDefault();const l=lot();if(!l){toast("Create an egg lot first",null);$("newd").open=true;$("nname").focus();return}const d=$("tdate").value;let t=parseFloat($("ttemp").value);
-  if(!d||isNaN(t))return;if(F())t=(t-32)/1.8;t=Math.round(t*100)/100;
-  const old=l.r.find(x=>x[0]===d);l.r=l.r.filter(x=>x[0]!==d);l.r.push([d,t]);
-  save();render();$("ttemp").value="";
-  toast(old?`Replaced ${nice(d)}`:`Saved ${nice(d)}`,()=>{l.r=l.r.filter(x=>x[0]!==d);if(old)l.r.push(old)});
+document.querySelectorAll("#useg button").forEach(b=>b.addEventListener("click",()=>{st.unit=b.dataset.u;save();render();if($("sheet").classList.contains("on"))openSheet(sheetLot,true)}));
+document.querySelectorAll("#tseg button").forEach(b=>b.addEventListener("click",()=>{st.theme=b.dataset.t;save();render()}));
+document.querySelectorAll(".tabs [data-v]").forEach(b=>b.addEventListener("click",()=>{st.view=b.dataset.v;save();render()}));
+document.querySelector(".tabs").addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){const V=["lots","time","res"],I={lots:"tabL",time:"tabT",res:"tabR"};st.view=V[(V.indexOf(st.view)+(e.key==="ArrowRight"?1:2))%3];save();render();$(I[st.view]).focus()}});
+$("tip").addEventListener("click",e=>{if(e.target.id==="tipn"){st.tip++;save();render()}});
+
+// cards
+$("cards").addEventListener("click",e=>{
+  const lg=e.target.closest("[data-log]");if(lg){openSheet(lg.dataset.log);return}
+  const xp=e.target.closest("[data-xp]");if(xp){goRes(xp.dataset.xp);return}
+  const op=e.target.closest("[data-open]");if(op){const id=op.dataset.open;st.open=st.open===id?null:id;st.cur=id;save();render();return}
 });
-$("log").addEventListener("click",e=>{const b=e.target.closest(".x");if(!b)return;const l=lot(),old=l.r.find(x=>x[0]===b.dataset.d);l.r=l.r.filter(x=>x!==old);save();render();toast(`Deleted ${nice(old[0])}`,()=>l.r.push(old))});
-$("obs").addEventListener("change",e=>{const i=e.target.closest("input[data-m]");if(!i)return;const l=lot();l.obs=l.obs||{};const m=i.dataset.m,old=l.obs[m];if(i.value)l.obs[m]=i.value;else delete l.obs[m];save();render();toast(`${NAMES[m]} date saved`,()=>{if(old)l.obs[m]=old;else delete l.obs[m]})});
-$("obs").addEventListener("click",e=>{const b=e.target.closest("[data-clr]");if(!b)return;const l=lot(),m=b.dataset.clr,old=l.obs[m];delete l.obs[m];save();render();toast(`${NAMES[m]} date cleared`,()=>{l.obs[m]=old})});
+function goRes(id){st.view="lots";st.open=id;st.cur=id;save();render();const h=$("resH");if(h)h.scrollIntoView({behavior:"smooth",block:"start"});const i=document.querySelector('#obs input[data-m]');if(i)setTimeout(()=>{try{i.focus({preventScroll:true})}catch(e){}},400)}
+$("xlots").addEventListener("click",e=>{const b=e.target.closest("[data-xp]");if(b)goRes(b.dataset.xp)});
+function go(id){st.view="lots";st.open=id;st.cur=id;save();render();const el=document.querySelector(`.lc[data-id="${CSS.escape(id)}"]`);if(el)el.scrollIntoView({behavior:"smooth",block:"start"})}
+$("tlrows").addEventListener("click",e=>{const r=e.target.closest("[data-go]");if(r)go(r.dataset.go)});
+$("tlrows").addEventListener("keydown",e=>{const r=e.target.closest("[data-go]");if(r&&(e.key==="Enter"||e.key===" ")){e.preventDefault();go(r.dataset.go)}});
+
+// log sheet
+let sheetLot=null,dateOpen=false;
+function openSheet(id,keep){
+  $("toast").style.display="none";
+  if(!st.lots.length){toast("Create an egg lot first",null);return}
+  sheetLot=id||st.cur||st.lots[0].id;if(!byId(sheetLot))sheetLot=st.lots[0].id;
+  $("schips").innerHTML=st.lots.map(l=>`<button type="button" data-id="${esc(l.id)}" aria-pressed="${l.id===sheetLot}">${esc(l.name)}</button>`).join("");
+  $("tunit").textContent=F()?"°F":"°C";
+  if(!keep){dateOpen=false;$("tdate").value=today;$("tdate").hidden=true;
+    const l=byId(sheetLot),c=calc(l),lastT=c.rows.length?c.rows[c.rows.length-1].t:null;$("ttemp").value=lastT===null?"":(F()?(lastT*1.8+32):lastT).toFixed(1)}
+  setDLabel();$("sheet").classList.add("on");if(!keep)setTimeout(()=>{try{$("ttemp").focus();$("ttemp").select()}catch(e){}},50);
+}
+function setDLabel(){const d=$("tdate").value||today;$("dlabel").innerHTML=`<b>${d===today?"Today":nice(d)}</b>${d===today?", "+esc(nice(d)):""}`;$("dchg").textContent=dateOpen?"Use today":"Change date"}
+function closeSheet(){$("sheet").classList.remove("on");$("fab").focus()}
+$("fab").addEventListener("click",()=>openSheet(st.cur));
+$("shx").addEventListener("click",closeSheet);
+$("sheet").addEventListener("click",e=>{if(e.target.id==="sheet")closeSheet()});
+$("schips").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;sheetLot=b.dataset.id;document.querySelectorAll("#schips button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.id===sheetLot))});
+const step=d=>{const v=parseFloat($("ttemp").value);$("ttemp").value=((isNaN(v)?(F()?46:8):v)+d).toFixed(1)};
+$("tminus").addEventListener("click",()=>step(-.1));$("tplus").addEventListener("click",()=>step(.1));
+$("dchg").addEventListener("click",()=>{dateOpen=!dateOpen;$("tdate").hidden=!dateOpen;if(!dateOpen)$("tdate").value=today;else $("tdate").focus();setDLabel()});
+$("tdate").addEventListener("change",setDLabel);
+$("tf").addEventListener("submit",e=>{
+  e.preventDefault();const l=byId(sheetLot);if(!l)return;const d=$("tdate").value||today;let t=parseFloat($("ttemp").value);
+  if(isNaN(t)){$("ttemp").focus();return}if(F())t=(t-32)/1.8;t=Math.round(t*100)/100;
+  const old=l.r.find(x=>x[0]===d);l.r=l.r.filter(x=>x[0]!==d);l.r.push([d,t]);st.cur=l.id;
+  save();closeSheet();render();
+  toast(`${old?"Replaced":"Saved"} ${nice(d)} for ${l.name}`,()=>{l.r=l.r.filter(x=>x[0]!==d);if(old)l.r.push(old)});
+});
+
+// detail handlers
+$("log").addEventListener("click",e=>{const b=e.target.closest(".x");if(!b)return;const l=byId(st.open),old=l.r.find(x=>x[0]===b.dataset.d);l.r=l.r.filter(x=>x!==old);save();render();toast(`Deleted ${nice(old[0])}`,()=>l.r.push(old))});
+$("obs").addEventListener("change",e=>{const i=e.target.closest("input[data-m]");if(!i)return;const l=byId(st.open);l.obs=l.obs||{};const m=i.dataset.m,old=l.obs[m];if(i.value)l.obs[m]=i.value;else delete l.obs[m];save();render();toast(`${NAMES[m]} date saved`,()=>{if(old)l.obs[m]=old;else delete l.obs[m]})});
+$("obs").addEventListener("click",e=>{const b=e.target.closest("[data-clr]");if(!b)return;const l=byId(st.open),m=b.dataset.clr,old=l.obs[m];delete l.obs[m];save();render();toast(`${NAMES[m]} date cleared`,()=>{l.obs[m]=old})});
 $("sf").addEventListener("submit",e=>{
-  e.preventDefault();const l=lot();if(!l)return;const def=SP[$("ssp").value].ms;
-  l.name=$("sname").value.trim()||l.name;l.stock=$("sstock").value.trim();l.sp=$("ssp").value;l.start=$("sstart").value||l.start;l.atu0=r1(toC(+$("satu").value||0));
+  e.preventDefault();const l=byId(st.open);if(!l)return;const def=SP[$("ssp").value].ms;
+  l.name=$("sname").value.trim()||l.name;l.stock=$("sstock").value.trim();l.sp=$("ssp").value;l.start=$("sstart").value||l.start;l.atu0=r1(toC(+$("satu").value||0));l.egg=+$("segg").value>0?+$("segg").value:null;
   const v=[+$("se").value,+$("sh").value,+$("sm").value].map(x=>toC(x));
   const same=(x,i)=>Math.abs(x-def[i][0])<1;
   l.ms=v.every(same)?null:v.map((x,i)=>same(x,i)?def[i]:[Math.round(x),Math.round(x)]);
   save();render();toast("Settings saved",null);
 });
-$("reset").addEventListener("click",()=>{const l=lot();if(!l)return;l.ms=null;save();render();toast("Using default milestones",null)});
+$("reset").addEventListener("click",()=>{const l=byId(st.open);if(!l)return;l.ms=null;save();render();toast("Using default milestones",null)});
 $("dellot").addEventListener("click",()=>{
-  const l=lot();if(!l)return;const i=st.lots.indexOf(l);
-  st.lots.splice(i,1);st.cur=st.lots[0]?st.lots[0].id:null;save();render();toast(`Deleted ${l.name}`,()=>{st.lots.splice(i,0,l);st.cur=l.id});
+  const l=byId(st.open);if(!l)return;const i=st.lots.indexOf(l);
+  st.lots.splice(i,1);st.open=null;st.cur=st.lots[0]?st.lots[0].id:null;save();render();toast(`Deleted ${l.name}`,()=>{st.lots.splice(i,0,l);st.cur=l.id;st.open=l.id});
 });
+function addLot(o){st.lots.push(o);st.cur=o.id;st.open=null;st.view="lots";save();render()}
 $("nf").addEventListener("submit",e=>{
   e.preventDefault();const id="l"+Date.now();
-  st.lots.push({id,name:$("nname").value.trim()||"New lot",sp:$("nsp").value,start:$("nstart").value,atu0:r1(toC(+$("natu").value||0)),stock:$("nstock").value.trim(),ms:null,obs:{},r:[]});
-  st.cur=id;save();render();e.target.reset();$("nstart").value=today;toast("Lot created",null);
+  addLot({id,name:$("nname").value.trim()||"New lot",sp:$("nsp").value,start:$("nstart").value||today,atu0:r1(toC(+$("natu").value||0)),stock:$("nstock").value.trim(),egg:+$("negg").value>0?+$("negg").value:null,ms:null,obs:{},r:[]});
+  e.target.reset();$("nstart").value=today;$("newd").open=false;toast("Lot created. Tap Log today's temp to add a reading.",null);
 });
+$("startBtn").addEventListener("click",()=>{$("newd").open=true;$("nname").focus();$("newd").scrollIntoView({behavior:"smooth",block:"center"})});
+$("sampleBtn").addEventListener("click",()=>{
+  const start=addD(today,-38),r=[];for(let i=0;i<38;i++)r.push([addD(start,i),Math.round((8.6+Math.sin(i/5)*.9+(((i*7)%5)-2)*.12)*10)/10]);
+  addLot({id:"sample"+Date.now(),name:"Fall Chinook, stack 3",sample:true,sp:"chinook",stock:"Sample stock",start,atu0:0,ms:null,obs:{},r});
+  toast("Sample lot added. Delete it anytime under Details, Lot settings.",null);
+});
+
+// downloads
 const q=v=>`"${String(v).replace(/"/g,'""')}"`;
 const HDR="lot,species,stock,start_date,starting_ctu,date,temp_C,temp_F,ctu_day,ctu_total,atu_total_F,actual_eyed,actual_hatch,actual_emergence";
 const rowsOf=l=>{const o=l.obs||{};return calc(l).rows.map(r=>[q(l.name),SP[l.sp].name,q(l.stock||""),l.start,+l.atu0||0,r.d,r.t,(r.t*1.8+32).toFixed(1),r.u.toFixed(2),r.tot.toFixed(1),(r.tot*1.8).toFixed(1),o[0]||"",o[1]||"",o[2]||""].join(","))};
 const csvFor=ls=>[HDR,...ls.flatMap(rowsOf)].join("\r\n")+"\r\n";
-const scoreCsv=()=>["lot,species,stock,stage,actual_date,mean_temp_C,atu_predicted,atu_days_off,experimental_predicted,experimental_days_off,experimental_basis",...scoreRows().map(r=>[q(r.l.name),SP[r.l.sp].name,q(r.l.stock||""),NAMES[r.m],r.a,r.mt===null?"":r.mt.toFixed(2),r.pa||"",r.ea===null?"":r.ea,r.px||"",r.ex===null?"":r.ex,q(r.src)].join(","))].join("\r\n")+"\r\n";
+const scoreCsv=()=>["lot,species,stock,stage,actual_date,mean_temp_C,standard_predicted,standard_days_off,experimental_predicted,experimental_days_off,experimental_basis",...scoreRows().map(r=>[q(r.l.name),SP[r.l.sp].name,q(r.l.stock||""),NAMES[r.m],r.a,r.mt===null?"":r.mt.toFixed(2),r.pa||"",r.ea===null?"":r.ea,r.px||"",r.ex===null?"":r.ex,q(r.src)].join(","))].join("\r\n")+"\r\n";
 const slug=t=>t.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,60)||"lot";
 const note=t=>{$("copied").textContent=t};
 let dlNs=null;
 async function dl(ls,name,data){
   if(!data&&(!ls.length||!ls.some(l=>l.r.length))){note("No readings to download yet.");return}
-  if(!dlNs){note("Downloads aren't available in this view. Use Copy as CSV instead.");return}
+  if(!dlNs){note("Downloads aren't available in this view. Use Copy CSV instead.");return}
   try{await dlNs.save({filename:name,data:data||csvFor(ls)});note(`Saved ${name}`)}
-  catch(err){const c=err&&err.code;note(c==="declined"?"Download cancelled.":c==="rate_limited"?"A download is already waiting. Try again in a moment.":c==="host_unavailable"?"This app can't save files. Open the tracker in a browser or on a computer.":"Download isn't available here. Use Copy as CSV instead.")}
+  catch(err){const c=err&&err.code;note(c==="declined"?"Download cancelled.":c==="rate_limited"?"A download is already waiting. Try again in a moment.":c==="host_unavailable"?"This app can't save files. Open HatchCast in a browser or on a computer.":"Download isn't available here. Use Copy CSV instead.")}
 }
-$("dl").addEventListener("click",()=>{const l=lot();if(!l){note("Create an egg lot first.");return}dl([l],`hatchcast-${slug(l.name)}-${today}.csv`)});
+$("dl").addEventListener("click",()=>{const l=byId(st.open);if(l)dl([l],`hatchcast-${slug(l.name)}-${today}.csv`)});
 $("dlall").addEventListener("click",()=>dl(st.lots,`hatchcast-all-lots-${today}.csv`));
+$("dlscore2").addEventListener("click",()=>{if(!scoreRows().length){$("copied2").textContent="No actual dates recorded yet, so there is nothing to score.";return}dl([],`hatchcast-scoreboard-${today}.csv`,scoreCsv()).then(()=>{$("copied2").textContent=$("copied").textContent})});
 $("dlscore").addEventListener("click",()=>{if(!scoreRows().length){note("No actual dates recorded yet, so there is nothing to score.");return}dl([],`hatchcast-scoreboard-${today}.csv`,scoreCsv())});
-$("copy").addEventListener("click",async()=>{
-  const l=lot();if(!l){note("Create an egg lot first.");return}
-  try{await navigator.clipboard.writeText(csvFor([l]));note("Copied. Paste into Excel or Sheets.")}catch(err){note("Copy was blocked here. Open the page full screen and try again.")}
-});
-try{const u=window.claude&&window.claude.use;if(u)window.claude.use("downloads").then(ns=>{dlNs=ns;if(!ns){$("dl").hidden=true;$("dlall").hidden=true}}).catch(()=>{})}catch(e){}
+$("copy").addEventListener("click",async()=>{const l=byId(st.open);if(!l)return;try{await navigator.clipboard.writeText(csvFor([l]));note("Copied. Paste into Excel or Sheets.")}catch(err){note("Copy was blocked here. Open the page full screen and try again.")}});
+try{if(window.claude&&window.claude.use)window.claude.use("downloads").then(ns=>{dlNs=ns;if(!ns){$("dl").hidden=true;$("dlall").hidden=true;$("dlscore").hidden=true;$("dlscore2").hidden=true;$("xl1").hidden=true;$("xl2").hidden=true}}).catch(()=>{})}catch(e){}
+
+// overlays
 const route=()=>{$("terms").classList.toggle("on",location.hash==="#terms");$("help").classList.toggle("on",location.hash==="#help")};
 window.addEventListener("hashchange",route);
 const closeO=()=>{history.replaceState(null,"",location.pathname+location.search);route()};
 document.querySelectorAll(".closeO").forEach(a=>a.addEventListener("click",e=>{e.preventDefault();closeO()}));
 ["terms","help"].forEach(id=>$(id).addEventListener("click",e=>{if(e.target.id===id)closeO()}));
-document.addEventListener("keydown",e=>{if(e.key==="Escape")closeO()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){if($("sheet").classList.contains("on"))closeSheet();else closeO()}});
+
+// ---------- eye checks ----------
+function renderEyes(l){
+  const e=(l.eyes||[]).slice().sort((a,b)=>a[0]<b[0]?1:-1);
+  $("elist").innerHTML=e.length?`<div class="tw free" style="margin-top:10px"><table><thead><tr><th>Date</th><th class="n">% eyed</th><th></th></tr></thead><tbody>${e.map(x=>`<tr><td>${nice(x[0])}</td><td class="n">${x[1]}%</td><td class="n"><button class="x" type="button" data-ed="${x[0]}" aria-label="Delete eye check ${nice(x[0])}">×</button></td></tr>`).join("")}</tbody></table></div>`:"";
+  if(!$("edate").value)$("edate").value=today;
+}
+$("ef").addEventListener("submit",ev=>{
+  ev.preventDefault();const l=byId(st.open);if(!l)return;const d=$("edate").value||today,p=Math.max(0,Math.min(100,Math.round(+$("epct").value)));
+  if($("epct").value===""){$("epct").focus();return}
+  l.eyes=(l.eyes||[]).filter(x=>x[0]!==d);l.eyes.push([d,p]);l.obs=l.obs||{};
+  let msg=`Eye check saved: ${p}% eyed on ${nice(d)}`;
+  if(!l.obs[0]){const f=l.eyes.filter(x=>x[1]>=50).sort((a,b)=>a[0]<b[0]?-1:1)[0];if(f){l.obs[0]=f[0];msg+=`. Actual eyed date set to ${nice(f[0])}`}}
+  save();render();$("epct").value="";toast(msg,null);
+});
+$("elist").addEventListener("click",ev=>{const b=ev.target.closest("[data-ed]");if(!b)return;const l=byId(st.open),old=l.eyes.find(x=>x[0]===b.dataset.ed);l.eyes=l.eyes.filter(x=>x!==old);save();render();toast(`Deleted eye check ${nice(old[0])}`,()=>l.eyes.push(old))});
+const lastEye=l=>{const e=(l.eyes||[]).slice().sort((a,b)=>a[0]<b[0]?-1:1);return e.length?e[e.length-1][1]:null};
+
+// ---------- logger import ----------
+let pend=null;
+function splitCsv(line){const out=[];let cur="",q=false;for(let i=0;i<line.length;i++){const ch=line[i];if(q){if(ch==='"'){if(line[i+1]==='"'){cur+='"';i++}else q=false}else cur+=ch}else if(ch==='"')q=true;else if(ch===","||ch==="\t"||ch===";"&&!line.includes(",")){out.push(cur);cur=""}else cur+=ch}out.push(cur);return out.map(s=>s.trim())}
+function parseDay(s){
+  s=s.trim();let m=s.match(/^(\d{4})-(\d{1,2})-(\d{1,2})/);if(m)return `${m[1]}-${pad(+m[2])}-${pad(+m[3])}`;
+  m=s.match(/^(\d{1,2})\/(\d{1,2})\/(\d{2,4})/);if(m){let y=+m[3];if(y<100)y+=2000;return `${y}-${pad(+m[1])}-${pad(+m[2])}`}
+  return null;
+}
+function parseLogger(text){
+  const lines=text.split(/\r?\n/).filter(x=>x.trim());let hi=-1,dc=-1,tc=-1,unit=null;
+  for(let i=0;i<Math.min(lines.length,30);i++){const c=splitCsv(lines[i]);const d=c.findIndex(x=>/date|time/i.test(x)),t=c.findIndex(x=>/temp/i.test(x));if(d>=0&&t>=0){hi=i;dc=d;tc=t;const h=c[t];unit=/°\s*F|\bF\b|\(F\)|deg\s*F/i.test(h)?"F":/°\s*C|\bC\b|\(C\)|deg\s*C/i.test(h)?"C":null;break}}
+  if(hi<0){for(let i=0;i<Math.min(lines.length,10);i++){const c=splitCsv(lines[i]);if(c.length>=2&&parseDay(c[0])&&!isNaN(parseFloat(c[1]))){hi=i-1;dc=0;tc=1;break}}}
+  if(hi<-1||dc<0)return {err:"Couldn't find a date column and a temperature column in this file."};
+  const by={};let n=0;
+  for(let i=hi+1;i<lines.length;i++){const c=splitCsv(lines[i]);const d=parseDay(c[dc]||""),v=parseFloat((c[tc]||"").replace(",","."));if(!d||isNaN(v))continue;(by[d]=by[d]||[]).push(v);n++}
+  const days=Object.keys(by).sort();if(!days.length)return {err:"No readings with both a date and a temperature were found."};
+  if(!unit){const all=days.flatMap(d=>by[d]).sort((a,b)=>a-b);unit=all[Math.floor(all.length/2)]>30?"F":"C"}
+  const daily=days.map(d=>{const a=by[d],m=a.reduce((s,x)=>s+x,0)/a.length;return [d,Math.round((unit==="F"?(m-32)/1.8:m)*100)/100,a.length]});
+  return {daily,n,unit};
+}
+$("impf").addEventListener("change",async ev=>{
+  const f=ev.target.files&&ev.target.files[0];if(!f)return;pend=null;$("impacts").hidden=true;
+  try{const r=parseLogger(await f.text());
+    if(r.err){$("impmsg").textContent=r.err;return}
+    pend=r.daily;const d=r.daily,full=d.filter(x=>x[2]>=12).length;
+    $("impmsg").textContent=`${r.n.toLocaleString()} readings in °${r.unit} over ${plural(d.length,"day")} (${nice(d[0][0])} – ${nice(d[d.length-1][0])}). Daily averages ${tShow(Math.min(...d.map(x=>x[1])))} to ${tShow(Math.max(...d.map(x=>x[1])))}.${full<d.length?` ${plural(d.length-full,"day")} had fewer than 12 readings, often the first and last day.`:""}`;
+    $("impacts").hidden=false;
+  }catch(e){$("impmsg").textContent="That file couldn't be read."}
+});
+$("impgo").addEventListener("click",()=>{
+  const l=byId(st.open);if(!l||!pend)return;const rep=$("impr").checked,before=l.r.slice();let add=0,skip=0;
+  for(const[d,t]of pend){const has=l.r.some(x=>x[0]===d);if(has&&!rep){skip++;continue}l.r=l.r.filter(x=>x[0]!==d);l.r.push([d,t]);add++}
+  pend=null;$("impacts").hidden=true;$("impf").value="";$("impmsg").textContent="";save();render();
+  toast(`Imported ${plural(add,"day")}${skip?`, kept ${skip} typed in`:""}`,()=>{l.r=before});
+});
+$("impx").addEventListener("click",()=>{pend=null;$("impacts").hidden=true;$("impf").value="";$("impmsg").textContent=""});
+
+// ---------- graphs ----------
+const NS="http://www.w3.org/2000/svg";
+function cssv(n){return getComputedStyle(document.documentElement).getPropertyValue(n).trim()}
+function drawG3(){
+  const box=$("g3"),l=byId(st.open);if(!box||!l||box.offsetParent===null)return;
+  const W=box.clientWidth,H=box.clientHeight;if(W<50)return;
+  const c=calc(l),ms=msOf(l),f=fc(l),mL=W<520?40:52,mR=12,mT=10,mB=26;
+  const pts=[[l.start,+l.atu0||0],...c.rows.map(r=>[r.d,r.tot])];
+  const em=f.stages[2],endD=[today,c.last||today,em.hi,em.reached].filter(Boolean).sort().pop();
+  const x0=dn(l.start),x1=Math.max(dn(endD)+3,x0+14),yMax=Math.max(ms[2][1],c.tot)*1.06;
+  const X=d=>mL+(dn(d)-x0)/(x1-x0)*(W-mL-mR),Y=v=>mT+(1-v/yMax)*(H-mT-mB);
+  let s="";
+  const stepY=yMax>1600?500:yMax>700?250:100;
+  for(let v=0;v<=yMax;v+=stepY)s+=`<line x1="${mL}" x2="${W-mR}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${mL-6}" y="${Y(v)+4}" text-anchor="end" class="gl">${Math.round(fx(v))}</text>`;
+  ms.forEach((m,i)=>{const y1=Y(m[1]),y0=Y(m[0]),h=Math.max(5,y0-y1);s+=`<rect x="${mL}" y="${y0-h}" width="${W-mL-mR}" height="${h}" fill="var(--band)"/><text x="${W-mR-4}" y="${y0-h-4}" text-anchor="end" class="gl gb">${NAMES[i]}</text>`});
+  // x ticks
+  const days=x1-x0,need=Math.ceil(days*72/(W-mL-mR)),stp=[7,14,21,30,45,60,90].find(v=>v>=need)||90;
+  for(let d=0;d<=days-stp*.4;d+=stp){const dd=addD(l.start,d);s+=`<text x="${X(dd)}" y="${H-8}" text-anchor="middle" class="gl">${nice(dd)}</text>`}
+  if(dn(today)<=x1)s+=`<line x1="${X(today)}" x2="${X(today)}" y1="${mT}" y2="${H-mB}" stroke="var(--ink)" stroke-dasharray="3 3" opacity=".6"/>`;
+  s+=`<polyline fill="none" stroke="var(--acc)" stroke-width="2.5" stroke-linejoin="round" points="${pts.map(p=>X(p[0]).toFixed(1)+","+Y(p[1]).toFixed(1)).join(" ")}"/>`;
+  if(c.avg>0&&c.tot<ms[2][1]&&c.last){const days2=Math.ceil((ms[2][1]-c.tot)/c.avg),e=addD(c.last,days2);s+=`<line x1="${X(c.last)}" y1="${Y(c.tot)}" x2="${X(e)}" y2="${Y(ms[2][1])}" stroke="var(--acc)" stroke-width="2" stroke-dasharray="5 5"/>`}
+  [0,1,2].forEach(i=>{const a=(l.obs||{})[i];if(!a)return;let v=+l.atu0||0;for(const r of c.rows)if(r.d<=a)v=r.tot;s+=`<circle cx="${X(a)}" cy="${Y(v)}" r="5" fill="var(--ink)" stroke="var(--surf)" stroke-width="2"/>`});
+  box.querySelector("svg").innerHTML=s;
+}
+function drawG1(){
+  const box=$("g1");if(!box||box.offsetParent===null)return;const W=box.clientWidth;if(W<50)return;
+  const rows=scoreRows();
+  if(!rows.length){box.style.height="70px";box.querySelector("svg").innerHTML=`<text x="${W/2}" y="38" text-anchor="middle" class="gl">No actual dates yet. Record one on any lot to see this chart.</text>`;return}
+  const rh=30,mT=26,mB=26,lw=W<520?Math.min(130,W*.36):190,H=mT+mB+rows.length*rh;box.style.height=H+"px";
+  const mx=Math.max(5,...rows.flatMap(r=>[r.ea,r.ex].filter(v=>v!==null).map(Math.abs)))+1;
+  const X=v=>lw+(v+mx)/(2*mx)*(W-lw-14);
+  let s=`<line x1="${X(0)}" x2="${X(0)}" y1="${mT-6}" y2="${H-mB+4}" stroke="var(--ink)" opacity=".5"/>`;
+  const stp=mx>30?10:mx>12?5:2;
+  for(let v=-Math.floor(mx/stp)*stp;v<=mx;v+=stp)s+=`<text x="${X(v)}" y="${H-8}" text-anchor="middle" class="gl">${v>0?"+":""}${v}</text><line x1="${X(v)}" x2="${X(v)}" y1="${mT-6}" y2="${H-mB}" stroke="var(--line)"/>`;
+  s+=`<text x="${X(-mx)+2}" y="14" class="gl">← early</text><text x="${X(mx)-2}" y="14" text-anchor="end" class="gl">late →</text>`;
+  rows.forEach((r,i)=>{const y=mT+i*rh+rh/2,lab=`${r.l.name} · ${NAMES[r.m]}`,t=lab.length>(W<520?18:30)?lab.slice(0,W<520?17:29)+"…":lab;
+    s+=`<text x="${lw-8}" y="${y+4}" text-anchor="end" class="gl gi">${esc(t)}</text>`;
+    if(r.ea!==null&&r.ex!==null)s+=`<line x1="${X(r.ea)}" x2="${X(r.ex)}" y1="${y}" y2="${y}" stroke="var(--line)" stroke-width="3"/>`;
+    if(r.ea!==null)s+=`<circle cx="${X(r.ea)}" cy="${y}" r="6" fill="var(--surf)" stroke="var(--mut)" stroke-width="2.5"><title>Standard ${sd(r.ea)}</title></circle>`;
+    if(r.ex!==null)s+=`<circle cx="${X(r.ex)}" cy="${y}" r="6" fill="var(--acc)"><title>Experimental ${sd(r.ex)}</title></circle>`;});
+  box.querySelector("svg").innerHTML=s;
+  // MAE bars
+  const g=[0,1,2].map(m=>{const rr=rows.filter(r=>r.m===m),a=rr.filter(r=>r.ea!==null).map(r=>Math.abs(r.ea)),x=rr.filter(r=>r.ex!==null).map(r=>Math.abs(r.ex)),av=v=>v.length?v.reduce((p,q)=>p+q,0)/v.length:null;return {m,n:rr.length,a:av(a),x:av(x)}}).filter(v=>v.n);
+  const top=Math.max(1,...g.flatMap(v=>[v.a,v.x].filter(z=>z!==null)));
+  $("g2").innerHTML=g.map(v=>`<div class="mae"><b>${NAMES[v.m]} <small>${plural(v.n,"milestone")}</small></b>
+    <div class="mr"><span>Standard</span><i class="st" style="width:${v.a===null?0:v.a/top*100}%"></i><em>${v.a===null?"—":v.a.toFixed(1)+" d"}</em></div>
+    <div class="mr"><span>Experimental</span><i class="ex" style="width:${v.x===null?0:v.x/top*100}%"></i><em>${v.x===null?"—":v.x.toFixed(1)+" d"}</em></div></div>`).join("");
+}
+const gro=new ResizeObserver(()=>{drawG3();drawG1()});gro.observe($("g3"));gro.observe($("g1"));
+
+// ---------- xlsx ----------
+const CRC=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0}return b=>{let c=0xFFFFFFFF;for(let i=0;i<b.length;i++)c=t[(c^b[i])&255]^(c>>>8);return(c^0xFFFFFFFF)>>>0}})();
+function zip(files){
+  const enc=new TextEncoder(),parts=[],cen=[];let off=0;
+  for(const[name,str]of files){const nb=enc.encode(name),db=enc.encode(str),crc=CRC(db);
+    const h=new DataView(new ArrayBuffer(30));h.setUint32(0,0x04034b50,true);h.setUint16(4,20,true);h.setUint16(8,0,true);h.setUint32(14,crc,true);h.setUint32(18,db.length,true);h.setUint32(22,db.length,true);h.setUint16(26,nb.length,true);
+    parts.push(new Uint8Array(h.buffer),nb,db);
+    const c=new DataView(new ArrayBuffer(46));c.setUint32(0,0x02014b50,true);c.setUint16(4,20,true);c.setUint16(6,20,true);c.setUint32(16,crc,true);c.setUint32(20,db.length,true);c.setUint32(24,db.length,true);c.setUint16(28,nb.length,true);c.setUint32(42,off,true);
+    cen.push(new Uint8Array(c.buffer),nb);off+=30+nb.length+db.length}
+  const cs=cen.reduce((a,b)=>a+b.length,0),e=new DataView(new ArrayBuffer(22));e.setUint32(0,0x06054b50,true);e.setUint16(8,files.length,true);e.setUint16(10,files.length,true);e.setUint32(12,cs,true);e.setUint32(16,off,true);
+  const all=[...parts,...cen,new Uint8Array(e.buffer)],out=new Uint8Array(all.reduce((a,b)=>a+b.length,0));let p=0;for(const a of all){out.set(a,p);p+=a.length}return out;
+}
+const xe=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const col=i=>{let s="";i++;while(i){const m=(i-1)%26;s=String.fromCharCode(65+m)+s;i=Math.floor((i-1)/26)}return s};
+function sheetXml(rows,widths,drawing){
+  const sd=rows.map((r,ri)=>`<row r="${ri+1}">${r.map((v,ci)=>{if(v===null||v===undefined||v==="")return "";const ref=col(ci)+(ri+1),bold=ri===0||(r.bold)?' s="1"':"";
+    return typeof v==="number"&&isFinite(v)?`<c r="${ref}"${bold}><v>${v}</v></c>`:`<c r="${ref}" t="inlineStr"${bold}><is><t xml:space="preserve">${xe(v)}</t></is></c>`}).join("")}</row>`).join("");
+  return `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheetViews><sheetView workbookViewId="0"><pane ySplit="1" topLeftCell="A2" activePane="bottomLeft" state="frozen"/></sheetView></sheetViews><cols>${widths.map((w,i)=>`<col min="${i+1}" max="${i+1}" width="${w}" customWidth="1"/>`).join("")}</cols><sheetData>${sd}</sheetData>${drawing?'<drawing r:id="rId1"/>':""}</worksheet>`;
+}
+const cache=(arr,num)=>`<c:${num?"numCache":"strCache"}>${num?"<c:formatCode>General</c:formatCode>":""}<c:ptCount val="${arr.length}"/>${arr.map((v,i)=>v===null||v===undefined||v===""?"":`<c:pt idx="${i}"><c:v>${xe(v)}</c:v></c:pt>`).join("")}</c:${num?"numCache":"strCache"}>`;
+function chartXml(o){
+  const ser=o.series.map((s,i)=>`<c:ser><c:idx val="${i}"/><c:order val="${i}"/><c:tx><c:strRef><c:f>${s.nameRef}</c:f>${cache([s.name])}</c:strRef></c:tx><c:spPr>${o.type==="line"?`<a:ln w="28575"><a:solidFill><a:srgbClr val="${s.color}"/></a:solidFill></a:ln>`:`<a:solidFill><a:srgbClr val="${s.color}"/></a:solidFill>`}</c:spPr>${o.type==="line"?'<c:marker><c:symbol val="none"/></c:marker>':'<c:invertIfNegative val="0"/>'}<c:cat><c:${o.catNum?"numRef":"strRef"}><c:f>${o.catRef}</c:f>${cache(o.cats,o.catNum)}</c:${o.catNum?"numRef":"strRef"}></c:cat><c:val><c:numRef><c:f>${s.ref}</c:f>${cache(s.vals,true)}</c:numRef></c:val>${o.type==="line"?'<c:smooth val="0"/>':""}</c:ser>`).join("");
+  const title=t=>`<c:title><c:tx><c:rich><a:bodyPr/><a:p><a:pPr><a:defRPr sz="${t[1]||1200}" b="${t[1]?0:1}"/></a:pPr><a:r><a:rPr lang="en-US" sz="${t[1]||1200}" b="${t[1]?0:1}"/><a:t>${xe(t[0])}</a:t></a:r></a:p></c:rich></c:tx><c:overlay val="0"/></c:title>`;
+  const plot=o.type==="line"?`<c:lineChart><c:grouping val="standard"/><c:varyColors val="0"/>${ser}<c:marker val="1"/><c:axId val="111"/><c:axId val="222"/></c:lineChart>`:`<c:barChart><c:barDir val="${o.dir||"col"}"/><c:grouping val="clustered"/><c:varyColors val="0"/>${ser}<c:gapWidth val="80"/><c:axId val="111"/><c:axId val="222"/></c:barChart>`;
+  return `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><c:chartSpace xmlns:c="http://schemas.openxmlformats.org/drawingml/2006/chart" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><c:roundedCorners val="0"/><c:chart>${title([o.title])}<c:autoTitleDeleted val="0"/><c:plotArea><c:layout/>${plot}<c:catAx><c:axId val="111"/><c:scaling><c:orientation val="${o.dir==="bar"?"maxMin":"minMax"}"/></c:scaling><c:delete val="0"/><c:axPos val="${o.dir==="bar"?"l":"b"}"/>${o.xTitle?title([o.xTitle,1000]):""}<c:numFmt formatCode="General" sourceLinked="1"/><c:tickLblPos val="low"/><c:crossAx val="222"/><c:crosses val="autoZero"/><c:auto val="1"/><c:lblAlgn val="ctr"/><c:lblOffset val="100"/>${o.catNum?'<c:tickLblSkip val="7"/>':""}</c:catAx><c:valAx><c:axId val="222"/><c:scaling><c:orientation val="minMax"/></c:scaling><c:delete val="0"/><c:axPos val="${o.dir==="bar"?"b":"l"}"/><c:majorGridlines><c:spPr><a:ln><a:solidFill><a:srgbClr val="E2E8EA"/></a:solidFill></a:ln></c:spPr></c:majorGridlines>${o.yTitle?title([o.yTitle,1000]):""}<c:numFmt formatCode="General" sourceLinked="1"/><c:tickLblPos val="nextTo"/><c:crossAx val="111"/><c:crosses val="autoZero"/><c:crossBetween val="between"/></c:valAx></c:plotArea><c:legend><c:legendPos val="b"/><c:overlay val="0"/></c:legend><c:plotVisOnly val="1"/><c:dispBlanksAs val="gap"/></c:chart></c:chartSpace>`;
+}
+const drawingXml=(n,from,to)=>`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><xdr:wsDr xmlns:xdr="http://schemas.openxmlformats.org/drawingml/2006/spreadsheetDrawing" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><xdr:twoCellAnchor><xdr:from><xdr:col>${from[0]}</xdr:col><xdr:colOff>0</xdr:colOff><xdr:row>${from[1]}</xdr:row><xdr:rowOff>0</xdr:rowOff></xdr:from><xdr:to><xdr:col>${to[0]}</xdr:col><xdr:colOff>0</xdr:colOff><xdr:row>${to[1]}</xdr:row><xdr:rowOff>0</xdr:rowOff></xdr:to><xdr:graphicFrame macro=""><xdr:nvGraphicFramePr><xdr:cNvPr id="${n+1}" name="Chart ${n}"/><xdr:cNvGraphicFramePr/></xdr:nvGraphicFramePr><xdr:xfrm><a:off x="0" y="0"/><a:ext cx="0" cy="0"/></xdr:xfrm><a:graphic><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/chart"><c:chart xmlns:c="http://schemas.openxmlformats.org/drawingml/2006/chart" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" r:id="rId1"/></a:graphicData></a:graphic></xdr:graphicFrame><xdr:clientData/></xdr:twoCellAnchor></xdr:wsDr>`;
+function buildXlsx(){
+  const sheets=[],charts=[];const sr=scoreRows();
+  // Summary
+  const mae=[0,1,2].map(m=>{const rr=sr.filter(r=>r.m===m),a=rr.filter(r=>r.ea!==null).map(r=>Math.abs(r.ea)),x=rr.filter(r=>r.ex!==null).map(r=>Math.abs(r.ex)),av=v=>v.length?Math.round(v.reduce((p,q)=>p+q,0)/v.length*10)/10:null;return [NAMES[m],av(a),av(x),rr.length]});
+  const sum=[["Stage","Standard MAE (days)","Experimental MAE (days)","Milestones scored"],...mae,[],["HatchCast export",today],["Research question","Is a temperature-adjusted model more accurate than standard CTU/ATU math?"],["MAE","Mean absolute error: average days between predicted and actual milestone dates. Lower is better."],["Lots",st.lots.length],["Created by Michael Stocklin 2026"]];
+  sheets.push({name:"Summary",rows:sum,w:[22,22,24,18]});
+  charts.push({sheet:0,from:[5,1],to:[14,20],o:{type:"bar",title:"Average days off by stage (lower is better)",yTitle:"Days",catRef:"Summary!$A$2:$A$4",cats:NAMES,series:[{name:"Standard MAE (days)",nameRef:"Summary!$B$1",ref:"Summary!$B$2:$B$4",vals:mae.map(r=>r[1]),color:"8A9BA1"},{name:"Experimental MAE (days)",nameRef:"Summary!$C$1",ref:"Summary!$C$2:$C$4",vals:mae.map(r=>r[2]),color:"D9482B"}]}});
+  // Scoreboard
+  const sc=[["Milestone","Lot","Species","Stock","Egg weight (g)","Stage","Actual date","Mean temp (°C)","Standard predicted","Standard days off","Experimental predicted","Experimental days off","Experimental basis"],
+    ...sr.map(r=>[`${r.l.name} · ${NAMES[r.m]}`,r.l.name,SP[r.l.sp].name,r.l.stock||"",r.l.egg?+r.l.egg:null,NAMES[r.m],r.a,r.mt===null?null:Math.round(r.mt*100)/100,r.pa||"",r.ea,r.px||"",r.ex,r.src])];
+  sheets.push({name:"Scoreboard",rows:sc,w:[30,22,16,14,14,11,12,14,16,16,20,20,22]});
+  if(sr.length){const n=sr.length+1;charts.push({sheet:1,from:[1,n+2],to:[10,n+2+Math.max(16,Math.ceil(sr.length*1.3))],o:{type:"bar",dir:"bar",title:"Days off per milestone (negative = early)",yTitle:"Days off",catRef:`Scoreboard!$A$2:$A$${n}`,cats:sr.map(r=>`${r.l.name} · ${NAMES[r.m]}`),series:[{name:"Standard days off",nameRef:"Scoreboard!$J$1",ref:`Scoreboard!$J$2:$J$${n}`,vals:sr.map(r=>r.ea),color:"8A9BA1"},{name:"Experimental days off",nameRef:"Scoreboard!$L$1",ref:`Scoreboard!$L$2:$L$${n}`,vals:sr.map(r=>r.ex),color:"D9482B"}]}})}
+  // Thermal units by day for each lot
+  const L=st.lots.slice(0,30),series=L.map(l=>{const c=calc(l),m={};for(const r of c.rows)m[dn(r.d)-dn(l.start)]=r.tot;return {l,m,max:c.rows.length?dn(c.rows[c.rows.length-1].d)-dn(l.start):0}});
+  const maxD=Math.max(0,...series.map(s=>s.max));
+  const tu=[["Day of incubation",...L.map(l=>l.name+" (CTU)")]];for(let d=0;d<=maxD;d++)tu.push([d,...series.map(s=>s.m[d]===undefined?null:Math.round(s.m[d]*10)/10)]);
+  sheets.push({name:"Thermal units",rows:tu,w:[18,...L.map(()=>20)]});
+  if(L.length&&maxD>0){const pal=["D9482B","0B5D6E","1D7F46","A8620A","6B4FA0","3A7BD5","8A9BA1","C42B2B"];const n=maxD+2;
+    charts.push({sheet:2,from:[L.length+2,1],to:[L.length+12,22],o:{type:"line",catNum:true,title:"Thermal units (CTU) over incubation",xTitle:"Day of incubation",yTitle:"CTU",catRef:`'Thermal units'!$A$2:$A$${n}`,cats:tu.slice(1).map(r=>r[0]),series:L.map((l,i)=>({name:l.name+" (CTU)",nameRef:`'Thermal units'!$${col(i+1)}$1`,ref:`'Thermal units'!$${col(i+1)}$2:$${col(i+1)}$${n}`,vals:tu.slice(1).map(r=>r[i+1]),color:pal[i%pal.length]}))}})}
+  // Readings
+  const rd=[["Lot","Species","Stock","Egg weight (g)","Start date","Starting CTU","Date","Temp (°C)","Temp (°F)","CTU that day","CTU total","ATU total (°F)","Actual eyed","Actual hatch","Actual emergence"]];
+  for(const l of st.lots){const o=l.obs||{};for(const r of calc(l).rows)rd.push([l.name,SP[l.sp].name,l.stock||"",l.egg?+l.egg:null,l.start,+l.atu0||0,r.d,r.t,Math.round((r.t*1.8+32)*10)/10,Math.round(r.u*100)/100,Math.round(r.tot*10)/10,Math.round(r.tot*18)/10,o[0]||"",o[1]||"",o[2]||""])}
+  sheets.push({name:"Readings",rows:rd,w:[22,16,14,14,12,12,12,10,10,12,11,13,12,12,15]});
+  const ey=[["Lot","Species","Stock","Date","% eyed"]];for(const l of st.lots)for(const e of (l.eyes||[]).slice().sort((a,b)=>a[0]<b[0]?-1:1))ey.push([l.name,SP[l.sp].name,l.stock||"",e[0],e[1]]);
+  sheets.push({name:"Eye checks",rows:ey,w:[22,16,14,12,10]});
+  // assemble
+  const files=[],ct=[],wbRels=[];
+  sheets.forEach((s,i)=>{const ch=charts.findIndex(c=>c.sheet===i);files.push([`xl/worksheets/sheet${i+1}.xml`,sheetXml(s.rows,s.w,ch>=0)]);ct.push(`<Override PartName="/xl/worksheets/sheet${i+1}.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>`);wbRels.push(`<Relationship Id="rId${i+1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet${i+1}.xml"/>`);
+    if(ch>=0){const k=ch+1,c=charts[ch];files.push([`xl/worksheets/_rels/sheet${i+1}.xml.rels`,`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/drawing" Target="../drawings/drawing${k}.xml"/></Relationships>`]);
+      files.push([`xl/drawings/drawing${k}.xml`,drawingXml(k,c.from,c.to)]);files.push([`xl/drawings/_rels/drawing${k}.xml.rels`,`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/chart" Target="../charts/chart${k}.xml"/></Relationships>`]);
+      files.push([`xl/charts/chart${k}.xml`,chartXml(c.o)]);ct.push(`<Override PartName="/xl/drawings/drawing${k}.xml" ContentType="application/vnd.openxmlformats-officedocument.drawing+xml"/><Override PartName="/xl/charts/chart${k}.xml" ContentType="application/vnd.openxmlformats-officedocument.drawingml.chart+xml"/>`)}});
+  wbRels.push(`<Relationship Id="rId${sheets.length+1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/>`);
+  const head=[["[Content_Types].xml",`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/>${ct.join("")}</Types>`],
+    ["_rels/.rels",`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>`],
+    ["xl/workbook.xml",`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets>${sheets.map((s,i)=>`<sheet name="${xe(s.name)}" sheetId="${i+1}" r:id="rId${i+1}"/>`).join("")}</sheets></workbook>`],
+    ["xl/_rels/workbook.xml.rels",`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${wbRels.join("")}</Relationships>`],
+    ["xl/styles.xml",`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><fonts count="2"><font><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="11"/><name val="Calibri"/></font></fonts><fills count="2"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill></fills><borders count="1"><border><left/><right/><top/><bottom/><diagonal/></border></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="2"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="0" fontId="1" fillId="0" borderId="0" xfId="0" applyFont="1"/></cellXfs></styleSheet>`]];
+  return zip([...head,...files]);
+}
+window.hatchcastXlsx=()=>Array.from(buildXlsx());
+async function dlXlsx(noteFn){
+  if(!st.lots.length){noteFn("No lots to export yet.");return}
+  if(!dlNs){noteFn("Downloads aren't available in this view.");return}
+  const name=`hatchcast-${today}.xlsx`;
+  try{await dlNs.save({filename:name,data:buildXlsx()});noteFn(`Saved ${name}`)}
+  catch(err){const c=err&&err.code;noteFn(c==="declined"?"Download cancelled.":c==="rate_limited"?"A download is already waiting. Try again in a moment.":c==="host_unavailable"?"This app can't save files. Open HatchCast in a browser or on a computer.":"Download isn't available here.")}
+}
+$("xl1").addEventListener("click",()=>dlXlsx(note));
+$("xl2").addEventListener("click",()=>dlXlsx(t=>{$("copied2").textContent=t}));
+
 render();route();
 }
 </script>
